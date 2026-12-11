@@ -1,0 +1,2527 @@
+---
+meta:
+  data_version: 0.94
+  created: '2026-04-20'
+  revision: 2
+info:
+  balls_per_over: 6
+  city: Kolkata
+  competition: IPL
+  dates:
+  - '2026-04-19'
+  gender: male
+  match_type: T20
+  outcome:
+    winner: Kolkata Knight Riders
+    by:
+      wickets: 4
+  overs: 20
+  player_of_match:
+  - CV Varun
+  players:
+    Rajasthan Royals:
+    - Yash Raj Punja
+    - YBK Jaiswal
+    - V Suryavanshi
+    - Dhruv Jurel
+    - R Parag
+    - SO Hetmyer
+    - D Ferreira
+    - RA Jadeja
+    - JC Archer
+    - Ravi Bishnoi
+    - Brijesh Sharma
+    - N Burger
+    Kolkata Knight Riders:
+    - CV Varun
+    - TL Seifert
+    - AM Rahane
+    - A Raghuvanshi
+    - C Green
+    - R Powell
+    - RK Singh
+    - Ramandeep Singh
+    - AS Roy
+    - SP Narine
+    - VG Arora
+    - Kartik Tyagi
+  registry:
+    people:
+      A Raghuvanshi: d7017798
+      AM Rahane: 29e95537
+      AS Roy: e4cdf230
+      Brijesh Sharma: 133bbd61
+      C Green: eaa76d3c
+      CV Varun: 5b7ab5a9
+      D Ferreira: f0af99a7
+      Dhruv Jurel: bcf325d2
+      HAS Khalid: 291ded7c
+      HDPK Dharmasena: 323e4c16
+      JC Archer: 5574750c
+      Kartik Tyagi: 5d2eea49
+      M Krishnadas: e298c588
+      N Burger: 465aa633
+      R Parag: 04a418e8
+      R Powell: 650d5e49
+      RA Jadeja: fe93fd9d
+      RK Singh: 0a509d6b
+      Ramandeep Singh: be24ead0
+      Ravi Bishnoi: df064e1a
+      SO Hetmyer: 48a1d7b7
+      SP Narine: 9d430b40
+      TL Seifert: 4663bd23
+      V Narayan Kutty: 4bacee3d
+      V Suryavanshi: 470f446b
+      VG Arora: 7c3b3b78
+      VK Sharma: a7a49df4
+      YBK Jaiswal: 6c19c6e5
+      Yash Raj Punja: 02dfebbe
+    venues:
+      Eden Gardens, Kolkata: 672f066b
+  teams:
+  - Rajasthan Royals
+  - Kolkata Knight Riders
+  toss:
+    winner: Rajasthan Royals
+    decision: bat
+  umpires:
+  - HDPK Dharmasena
+  - M Krishnadas
+  venue: Eden Gardens, Kolkata
+  team_type: club
+innings:
+- 1st innings:
+    team: Rajasthan Royals
+    deliveries:
+    - 0.1:
+        actual_delivery: '0.1'
+        non_striker: V Suryavanshi
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: YBK Jaiswal
+    - 0.2:
+        actual_delivery: '0.2'
+        non_striker: YBK Jaiswal
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: V Suryavanshi
+    - 0.3:
+        actual_delivery: '0.3'
+        non_striker: V Suryavanshi
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: YBK Jaiswal
+    - 0.4:
+        actual_delivery: '0.4'
+        non_striker: V Suryavanshi
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: YBK Jaiswal
+    - 0.5:
+        actual_delivery: '0.5'
+        non_striker: V Suryavanshi
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: YBK Jaiswal
+    - 0.6:
+        actual_delivery: '0.6'
+        non_striker: V Suryavanshi
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: YBK Jaiswal
+    - 1.1:
+        actual_delivery: '1.1'
+        non_striker: YBK Jaiswal
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: V Suryavanshi
+    - 1.2:
+        actual_delivery: '1.2'
+        non_striker: YBK Jaiswal
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: V Suryavanshi
+    - 1.3:
+        actual_delivery: '1.3'
+        non_striker: YBK Jaiswal
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: V Suryavanshi
+    - 1.4:
+        actual_delivery: '1.4'
+        non_striker: YBK Jaiswal
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: V Suryavanshi
+    - 1.5:
+        actual_delivery: '1.5'
+        non_striker: YBK Jaiswal
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: V Suryavanshi
+    - 1.6:
+        actual_delivery: '1.6'
+        non_striker: YBK Jaiswal
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: V Suryavanshi
+    - 2.1:
+        actual_delivery: '2.1'
+        non_striker: YBK Jaiswal
+        bowler: C Green
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: V Suryavanshi
+    - 2.2:
+        actual_delivery: '2.2'
+        non_striker: V Suryavanshi
+        bowler: C Green
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: YBK Jaiswal
+    - 2.3:
+        actual_delivery: '2.3'
+        non_striker: V Suryavanshi
+        bowler: C Green
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: YBK Jaiswal
+    - 2.4:
+        actual_delivery: '2.4'
+        non_striker: V Suryavanshi
+        bowler: C Green
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: YBK Jaiswal
+    - 2.5:
+        actual_delivery: '2.5'
+        non_striker: V Suryavanshi
+        bowler: C Green
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: YBK Jaiswal
+    - 2.6:
+        actual_delivery: '2.6'
+        non_striker: V Suryavanshi
+        bowler: C Green
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: YBK Jaiswal
+    - 3.1:
+        actual_delivery: '3.1'
+        non_striker: YBK Jaiswal
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: V Suryavanshi
+    - 3.2:
+        actual_delivery: '3.2'
+        non_striker: YBK Jaiswal
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: V Suryavanshi
+    - 3.3:
+        actual_delivery: '3.3'
+        non_striker: YBK Jaiswal
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: V Suryavanshi
+    - 3.4:
+        actual_delivery: '3.4'
+        non_striker: V Suryavanshi
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: YBK Jaiswal
+    - 3.5:
+        actual_delivery: '3.5'
+        non_striker: YBK Jaiswal
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: V Suryavanshi
+    - 3.6:
+        actual_delivery: '3.6'
+        non_striker: YBK Jaiswal
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: V Suryavanshi
+    - 4.1:
+        actual_delivery: '4.1'
+        non_striker: YBK Jaiswal
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: V Suryavanshi
+    - 4.2:
+        actual_delivery: '4.2'
+        non_striker: YBK Jaiswal
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: V Suryavanshi
+    - 4.3:
+        actual_delivery: '4.3'
+        non_striker: YBK Jaiswal
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: V Suryavanshi
+    - 4.4:
+        actual_delivery: '4.4'
+        non_striker: YBK Jaiswal
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: V Suryavanshi
+    - 4.5:
+        actual_delivery: '4.5'
+        non_striker: YBK Jaiswal
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: V Suryavanshi
+    - 4.6:
+        actual_delivery: '4.6'
+        non_striker: YBK Jaiswal
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: V Suryavanshi
+    - 5.1:
+        actual_delivery: '5.1'
+        non_striker: V Suryavanshi
+        bowler: C Green
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: YBK Jaiswal
+    - 5.2:
+        actual_delivery: '5.2'
+        non_striker: V Suryavanshi
+        bowler: C Green
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: YBK Jaiswal
+    - 5.3:
+        actual_delivery: '5.2'
+        non_striker: V Suryavanshi
+        bowler: C Green
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: YBK Jaiswal
+    - 5.4:
+        actual_delivery: '5.3'
+        non_striker: YBK Jaiswal
+        bowler: C Green
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: V Suryavanshi
+    - 5.5:
+        actual_delivery: '5.4'
+        non_striker: YBK Jaiswal
+        bowler: C Green
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: V Suryavanshi
+    - 5.6:
+        actual_delivery: '5.4'
+        non_striker: YBK Jaiswal
+        bowler: C Green
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: V Suryavanshi
+    - 5.7:
+        actual_delivery: '5.4'
+        non_striker: YBK Jaiswal
+        bowler: C Green
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: V Suryavanshi
+    - 5.8:
+        actual_delivery: '5.5'
+        non_striker: V Suryavanshi
+        bowler: C Green
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: YBK Jaiswal
+    - 5.9:
+        actual_delivery: '5.6'
+        non_striker: V Suryavanshi
+        bowler: C Green
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: YBK Jaiswal
+    - 5.10:
+        actual_delivery: '5.6'
+        non_striker: V Suryavanshi
+        bowler: C Green
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: YBK Jaiswal
+    - 6.1:
+        actual_delivery: '6.1'
+        non_striker: YBK Jaiswal
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: V Suryavanshi
+    - 6.2:
+        actual_delivery: '6.2'
+        non_striker: V Suryavanshi
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: YBK Jaiswal
+    - 6.3:
+        actual_delivery: '6.3'
+        non_striker: V Suryavanshi
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: YBK Jaiswal
+    - 6.4:
+        actual_delivery: '6.4'
+        non_striker: V Suryavanshi
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: YBK Jaiswal
+    - 6.5:
+        actual_delivery: '6.5'
+        non_striker: V Suryavanshi
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: YBK Jaiswal
+    - 6.6:
+        actual_delivery: '6.6'
+        non_striker: YBK Jaiswal
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: V Suryavanshi
+    - 7.1:
+        actual_delivery: '7.1'
+        non_striker: V Suryavanshi
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: YBK Jaiswal
+    - 7.2:
+        actual_delivery: '7.2'
+        non_striker: V Suryavanshi
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: YBK Jaiswal
+    - 7.3:
+        actual_delivery: '7.3'
+        non_striker: YBK Jaiswal
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: V Suryavanshi
+    - 7.4:
+        actual_delivery: '7.4'
+        non_striker: YBK Jaiswal
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: V Suryavanshi
+    - 7.5:
+        actual_delivery: '7.5'
+        non_striker: V Suryavanshi
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: YBK Jaiswal
+    - 7.6:
+        actual_delivery: '7.6'
+        non_striker: YBK Jaiswal
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: V Suryavanshi
+    - 8.1:
+        actual_delivery: '8.1'
+        non_striker: YBK Jaiswal
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: V Suryavanshi
+    - 8.2:
+        actual_delivery: '8.2'
+        non_striker: V Suryavanshi
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: YBK Jaiswal
+    - 8.3:
+        actual_delivery: '8.3'
+        non_striker: V Suryavanshi
+        bowler: CV Varun
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          legbyes: 1
+        batsman: YBK Jaiswal
+    - 8.4:
+        actual_delivery: '8.4'
+        non_striker: YBK Jaiswal
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: V Suryavanshi
+        wicket:
+          player_out: V Suryavanshi
+          fielders:
+          - Ramandeep Singh
+          kind: caught
+    - 8.5:
+        actual_delivery: '8.5'
+        non_striker: YBK Jaiswal
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Dhruv Jurel
+    - 8.6:
+        actual_delivery: '8.6'
+        non_striker: YBK Jaiswal
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Dhruv Jurel
+    - 9.1:
+        actual_delivery: '9.1'
+        non_striker: Dhruv Jurel
+        bowler: Ramandeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: YBK Jaiswal
+    - 9.2:
+        actual_delivery: '9.2'
+        non_striker: YBK Jaiswal
+        bowler: Ramandeep Singh
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: Dhruv Jurel
+    - 9.3:
+        actual_delivery: '9.3'
+        non_striker: YBK Jaiswal
+        bowler: Ramandeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Dhruv Jurel
+    - 9.4:
+        actual_delivery: '9.4'
+        non_striker: Dhruv Jurel
+        bowler: Ramandeep Singh
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: YBK Jaiswal
+    - 9.5:
+        actual_delivery: '9.4'
+        non_striker: Dhruv Jurel
+        bowler: Ramandeep Singh
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: YBK Jaiswal
+    - 9.6:
+        actual_delivery: '9.5'
+        non_striker: Dhruv Jurel
+        bowler: Ramandeep Singh
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: YBK Jaiswal
+    - 9.7:
+        actual_delivery: '9.5'
+        non_striker: Dhruv Jurel
+        bowler: Ramandeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: YBK Jaiswal
+    - 9.8:
+        actual_delivery: '9.6'
+        non_striker: YBK Jaiswal
+        bowler: Ramandeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Dhruv Jurel
+    - 10.1:
+        actual_delivery: '10.1'
+        non_striker: YBK Jaiswal
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Dhruv Jurel
+    - 10.2:
+        actual_delivery: '10.2'
+        non_striker: Dhruv Jurel
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: YBK Jaiswal
+    - 10.3:
+        actual_delivery: '10.3'
+        non_striker: YBK Jaiswal
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Dhruv Jurel
+        wicket:
+          player_out: Dhruv Jurel
+          fielders:
+          - TL Seifert
+          kind: stumped
+    - 10.4:
+        actual_delivery: '10.4'
+        non_striker: YBK Jaiswal
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Parag
+    - 10.5:
+        actual_delivery: '10.5'
+        non_striker: YBK Jaiswal
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Parag
+    - 10.6:
+        actual_delivery: '10.6'
+        non_striker: YBK Jaiswal
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Parag
+    - 11.1:
+        actual_delivery: '11.1'
+        non_striker: YBK Jaiswal
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Parag
+    - 11.2:
+        actual_delivery: '11.2'
+        non_striker: R Parag
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: YBK Jaiswal
+        wicket:
+          player_out: YBK Jaiswal
+          fielders:
+          - AM Rahane
+          kind: caught
+    - 11.3:
+        actual_delivery: '11.3'
+        non_striker: R Parag
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SO Hetmyer
+    - 11.4:
+        actual_delivery: '11.4'
+        non_striker: SO Hetmyer
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Parag
+    - 11.5:
+        actual_delivery: '11.5'
+        non_striker: R Parag
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SO Hetmyer
+    - 11.6:
+        actual_delivery: '11.6'
+        non_striker: SO Hetmyer
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: R Parag
+    - 12.1:
+        actual_delivery: '12.1'
+        non_striker: R Parag
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SO Hetmyer
+    - 12.2:
+        actual_delivery: '12.2'
+        non_striker: SO Hetmyer
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Parag
+    - 12.3:
+        actual_delivery: '12.3'
+        non_striker: R Parag
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: SO Hetmyer
+    - 12.4:
+        actual_delivery: '12.4'
+        non_striker: R Parag
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SO Hetmyer
+    - 12.5:
+        actual_delivery: '12.5'
+        non_striker: SO Hetmyer
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Parag
+    - 12.6:
+        actual_delivery: '12.6'
+        non_striker: R Parag
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SO Hetmyer
+    - 13.1:
+        actual_delivery: '13.1'
+        non_striker: R Parag
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: SO Hetmyer
+    - 13.2:
+        actual_delivery: '13.2'
+        non_striker: R Parag
+        bowler: Kartik Tyagi
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          legbyes: 1
+        batsman: SO Hetmyer
+    - 13.3:
+        actual_delivery: '13.3'
+        non_striker: SO Hetmyer
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Parag
+    - 13.4:
+        actual_delivery: '13.4'
+        non_striker: SO Hetmyer
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Parag
+    - 13.5:
+        actual_delivery: '13.5'
+        non_striker: R Parag
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: SO Hetmyer
+    - 13.6:
+        actual_delivery: '13.6'
+        non_striker: R Parag
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: SO Hetmyer
+    - 14.1:
+        actual_delivery: '14.1'
+        non_striker: SO Hetmyer
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Parag
+    - 14.2:
+        actual_delivery: '14.2'
+        non_striker: SO Hetmyer
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Parag
+    - 14.3:
+        actual_delivery: '14.3'
+        non_striker: SO Hetmyer
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: R Parag
+    - 14.4:
+        actual_delivery: '14.4'
+        non_striker: SO Hetmyer
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Parag
+        wicket:
+          player_out: R Parag
+          kind: bowled
+    - 14.5:
+        actual_delivery: '14.5'
+        non_striker: SO Hetmyer
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: D Ferreira
+    - 14.6:
+        actual_delivery: '14.6'
+        non_striker: D Ferreira
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: SO Hetmyer
+    - 15.1:
+        actual_delivery: '15.1'
+        non_striker: SO Hetmyer
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        replacements:
+          match:
+          - in: A Raghuvanshi
+            out: CV Varun
+            team: Kolkata Knight Riders
+            reason: impact_player
+        batsman: D Ferreira
+    - 15.2:
+        actual_delivery: '15.2'
+        non_striker: SO Hetmyer
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: D Ferreira
+    - 15.3:
+        actual_delivery: '15.3'
+        non_striker: SO Hetmyer
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: D Ferreira
+    - 15.4:
+        actual_delivery: '15.4'
+        non_striker: SO Hetmyer
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: D Ferreira
+    - 15.5:
+        actual_delivery: '15.5'
+        non_striker: SO Hetmyer
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: D Ferreira
+    - 15.6:
+        actual_delivery: '15.6'
+        non_striker: SO Hetmyer
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: D Ferreira
+        wicket:
+          player_out: D Ferreira
+          kind: caught and bowled
+    - 16.1:
+        actual_delivery: '16.1'
+        non_striker: RA Jadeja
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: SO Hetmyer
+    - 16.2:
+        actual_delivery: '16.2'
+        non_striker: RA Jadeja
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SO Hetmyer
+    - 16.3:
+        actual_delivery: '16.3'
+        non_striker: SO Hetmyer
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RA Jadeja
+    - 16.4:
+        actual_delivery: '16.4'
+        non_striker: SO Hetmyer
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RA Jadeja
+    - 16.5:
+        actual_delivery: '16.5'
+        non_striker: RA Jadeja
+        bowler: VG Arora
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: SO Hetmyer
+    - 16.6:
+        actual_delivery: '16.5'
+        non_striker: RA Jadeja
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: SO Hetmyer
+    - 16.7:
+        actual_delivery: '16.6'
+        non_striker: RA Jadeja
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SO Hetmyer
+    - 17.1:
+        actual_delivery: '17.1'
+        non_striker: RA Jadeja
+        bowler: Ramandeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SO Hetmyer
+    - 17.2:
+        actual_delivery: '17.2'
+        non_striker: SO Hetmyer
+        bowler: Ramandeep Singh
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: RA Jadeja
+    - 17.3:
+        actual_delivery: '17.3'
+        non_striker: SO Hetmyer
+        bowler: Ramandeep Singh
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RA Jadeja
+    - 17.4:
+        actual_delivery: '17.4'
+        non_striker: SO Hetmyer
+        bowler: Ramandeep Singh
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: RA Jadeja
+    - 17.5:
+        actual_delivery: '17.4'
+        non_striker: SO Hetmyer
+        bowler: Ramandeep Singh
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: RA Jadeja
+    - 17.6:
+        actual_delivery: '17.4'
+        non_striker: SO Hetmyer
+        bowler: Ramandeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RA Jadeja
+    - 17.7:
+        actual_delivery: '17.5'
+        non_striker: RA Jadeja
+        bowler: Ramandeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SO Hetmyer
+    - 17.8:
+        actual_delivery: '17.6'
+        non_striker: SO Hetmyer
+        bowler: Ramandeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RA Jadeja
+    - 18.1:
+        actual_delivery: '18.1'
+        non_striker: SO Hetmyer
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RA Jadeja
+        wicket:
+          player_out: RA Jadeja
+          fielders:
+          - C Green
+          kind: caught
+    - 18.2:
+        actual_delivery: '18.2'
+        non_striker: SO Hetmyer
+        bowler: Kartik Tyagi
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: JC Archer
+    - 18.3:
+        actual_delivery: '18.2'
+        non_striker: SO Hetmyer
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: JC Archer
+    - 18.4:
+        actual_delivery: '18.3'
+        non_striker: JC Archer
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: SO Hetmyer
+        wicket:
+          player_out: SO Hetmyer
+          fielders:
+          - A Raghuvanshi
+          kind: caught
+    - 18.5:
+        actual_delivery: '18.4'
+        non_striker: JC Archer
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Ravi Bishnoi
+    - 18.6:
+        actual_delivery: '18.5'
+        non_striker: JC Archer
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Ravi Bishnoi
+        wicket:
+          player_out: Ravi Bishnoi
+          fielders:
+          - TL Seifert
+          kind: caught
+    - 18.7:
+        actual_delivery: '18.6'
+        non_striker: JC Archer
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Brijesh Sharma
+    - 19.1:
+        actual_delivery: '19.1'
+        non_striker: Brijesh Sharma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: JC Archer
+    - 19.2:
+        actual_delivery: '19.2'
+        non_striker: Brijesh Sharma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: JC Archer
+    - 19.3:
+        actual_delivery: '19.3'
+        non_striker: JC Archer
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Brijesh Sharma
+    - 19.4:
+        actual_delivery: '19.4'
+        non_striker: JC Archer
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Brijesh Sharma
+    - 19.5:
+        actual_delivery: '19.5'
+        non_striker: Brijesh Sharma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: JC Archer
+    - 19.6:
+        actual_delivery: '19.6'
+        non_striker: Brijesh Sharma
+        bowler: VG Arora
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          byes: 1
+        batsman: JC Archer
+        wicket:
+          player_out: JC Archer
+          fielders:
+          - TL Seifert
+          - VG Arora
+          kind: run out
+- 2nd innings:
+    team: Kolkata Knight Riders
+    deliveries:
+    - 0.1:
+        actual_delivery: '0.1'
+        non_striker: AM Rahane
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: TL Seifert
+        wicket:
+          player_out: TL Seifert
+          kind: bowled
+    - 0.2:
+        actual_delivery: '0.2'
+        non_striker: AM Rahane
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 0.3:
+        actual_delivery: '0.3'
+        non_striker: AM Rahane
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 0.4:
+        actual_delivery: '0.4'
+        non_striker: AM Rahane
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 0.5:
+        actual_delivery: '0.5'
+        non_striker: AM Rahane
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 0.6:
+        actual_delivery: '0.6'
+        non_striker: AM Rahane
+        bowler: JC Archer
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: A Raghuvanshi
+    - 0.7:
+        actual_delivery: '0.6'
+        non_striker: AM Rahane
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: A Raghuvanshi
+    - 1.1:
+        actual_delivery: '1.1'
+        non_striker: A Raghuvanshi
+        bowler: N Burger
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AM Rahane
+    - 1.2:
+        actual_delivery: '1.2'
+        non_striker: A Raghuvanshi
+        bowler: N Burger
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AM Rahane
+        wicket:
+          player_out: AM Rahane
+          fielders:
+          - Dhruv Jurel
+          kind: caught
+    - 1.3:
+        actual_delivery: '1.3'
+        non_striker: A Raghuvanshi
+        bowler: N Burger
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Green
+    - 1.4:
+        actual_delivery: '1.4'
+        non_striker: C Green
+        bowler: N Burger
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 1.5:
+        actual_delivery: '1.5'
+        non_striker: A Raghuvanshi
+        bowler: N Burger
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Green
+    - 1.6:
+        actual_delivery: '1.6'
+        non_striker: A Raghuvanshi
+        bowler: N Burger
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Green
+    - 2.1:
+        actual_delivery: '2.1'
+        non_striker: C Green
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 2.2:
+        actual_delivery: '2.2'
+        non_striker: A Raghuvanshi
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Green
+    - 2.3:
+        actual_delivery: '2.3'
+        non_striker: A Raghuvanshi
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Green
+    - 2.4:
+        actual_delivery: '2.4'
+        non_striker: A Raghuvanshi
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Green
+    - 2.5:
+        actual_delivery: '2.5'
+        non_striker: A Raghuvanshi
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Green
+    - 2.6:
+        actual_delivery: '2.6'
+        non_striker: C Green
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 3.1:
+        actual_delivery: '3.1'
+        non_striker: A Raghuvanshi
+        bowler: N Burger
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Green
+    - 3.2:
+        actual_delivery: '3.2'
+        non_striker: C Green
+        bowler: N Burger
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 3.3:
+        actual_delivery: '3.3'
+        non_striker: C Green
+        bowler: N Burger
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 3.4:
+        actual_delivery: '3.4'
+        non_striker: A Raghuvanshi
+        bowler: N Burger
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Green
+    - 3.5:
+        actual_delivery: '3.5'
+        non_striker: A Raghuvanshi
+        bowler: N Burger
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: C Green
+    - 3.6:
+        actual_delivery: '3.6'
+        non_striker: A Raghuvanshi
+        bowler: N Burger
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: C Green
+    - 4.1:
+        actual_delivery: '4.1'
+        non_striker: C Green
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 4.2:
+        actual_delivery: '4.2'
+        non_striker: A Raghuvanshi
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Green
+    - 4.3:
+        actual_delivery: '4.3'
+        non_striker: A Raghuvanshi
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Green
+    - 4.4:
+        actual_delivery: '4.4'
+        non_striker: A Raghuvanshi
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: C Green
+        wicket:
+          player_out: C Green
+          fielders:
+          - Dhruv Jurel
+          kind: stumped
+    - 4.5:
+        actual_delivery: '4.4'
+        non_striker: A Raghuvanshi
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Powell
+    - 4.6:
+        actual_delivery: '4.5'
+        non_striker: R Powell
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 4.7:
+        actual_delivery: '4.6'
+        non_striker: R Powell
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 5.1:
+        actual_delivery: '5.1'
+        non_striker: R Powell
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        replacements:
+          match:
+          - in: Yash Raj Punja
+            out: V Suryavanshi
+            team: Rajasthan Royals
+            reason: impact_player
+        batsman: A Raghuvanshi
+    - 5.2:
+        actual_delivery: '5.2'
+        non_striker: R Powell
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 5.3:
+        actual_delivery: '5.3'
+        non_striker: A Raghuvanshi
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: R Powell
+    - 5.4:
+        actual_delivery: '5.4'
+        non_striker: A Raghuvanshi
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: R Powell
+    - 5.5:
+        actual_delivery: '5.5'
+        non_striker: A Raghuvanshi
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Powell
+    - 5.6:
+        actual_delivery: '5.6'
+        non_striker: A Raghuvanshi
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Powell
+    - 6.1:
+        actual_delivery: '6.1'
+        non_striker: A Raghuvanshi
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Powell
+    - 6.2:
+        actual_delivery: '6.2'
+        non_striker: A Raghuvanshi
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Powell
+    - 6.3:
+        actual_delivery: '6.3'
+        non_striker: R Powell
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 6.4:
+        actual_delivery: '6.4'
+        non_striker: R Powell
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 6.5:
+        actual_delivery: '6.5'
+        non_striker: R Powell
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 6.6:
+        actual_delivery: '6.6'
+        non_striker: R Powell
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+        wicket:
+          player_out: A Raghuvanshi
+          kind: lbw
+    - 7.1:
+        actual_delivery: '7.1'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Powell
+    - 7.2:
+        actual_delivery: '7.2'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Powell
+    - 7.3:
+        actual_delivery: '7.3'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Powell
+    - 7.4:
+        actual_delivery: '7.4'
+        non_striker: R Powell
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 7.5:
+        actual_delivery: '7.5'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: R Powell
+    - 7.6:
+        actual_delivery: '7.6'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Powell
+    - 8.1:
+        actual_delivery: '8.1'
+        non_striker: RK Singh
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Powell
+    - 8.2:
+        actual_delivery: '8.2'
+        non_striker: R Powell
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 8.3:
+        actual_delivery: '8.3'
+        non_striker: RK Singh
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Powell
+    - 8.4:
+        actual_delivery: '8.4'
+        non_striker: RK Singh
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Powell
+    - 8.5:
+        actual_delivery: '8.5'
+        non_striker: R Powell
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 8.6:
+        actual_delivery: '8.6'
+        non_striker: RK Singh
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Powell
+    - 9.1:
+        actual_delivery: '9.1'
+        non_striker: R Powell
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: RK Singh
+    - 9.2:
+        actual_delivery: '9.2'
+        non_striker: R Powell
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 9.3:
+        actual_delivery: '9.3'
+        non_striker: RK Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: R Powell
+    - 9.4:
+        actual_delivery: '9.3'
+        non_striker: RK Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Powell
+    - 9.5:
+        actual_delivery: '9.4'
+        non_striker: RK Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Powell
+    - 9.6:
+        actual_delivery: '9.5'
+        non_striker: R Powell
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 9.7:
+        actual_delivery: '9.6'
+        non_striker: RK Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: R Powell
+    - 10.1:
+        actual_delivery: '10.1'
+        non_striker: RK Singh
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: R Powell
+        wicket:
+          player_out: R Powell
+          fielders:
+          - D Ferreira
+          kind: caught
+    - 10.2:
+        actual_delivery: '10.2'
+        non_striker: RK Singh
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Ramandeep Singh
+    - 10.3:
+        actual_delivery: '10.3'
+        non_striker: Ramandeep Singh
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 10.4:
+        actual_delivery: '10.4'
+        non_striker: RK Singh
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Ramandeep Singh
+    - 10.5:
+        actual_delivery: '10.5'
+        non_striker: Ramandeep Singh
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RK Singh
+    - 10.6:
+        actual_delivery: '10.6'
+        non_striker: Ramandeep Singh
+        bowler: RA Jadeja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RK Singh
+    - 11.1:
+        actual_delivery: '11.1'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Ramandeep Singh
+    - 11.2:
+        actual_delivery: '11.2'
+        non_striker: Ramandeep Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 11.3:
+        actual_delivery: '11.3'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Ramandeep Singh
+    - 11.4:
+        actual_delivery: '11.4'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Ramandeep Singh
+    - 11.5:
+        actual_delivery: '11.5'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Ramandeep Singh
+    - 11.6:
+        actual_delivery: '11.6'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Ramandeep Singh
+    - 12.1:
+        actual_delivery: '12.1'
+        non_striker: RK Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Ramandeep Singh
+    - 12.2:
+        actual_delivery: '12.2'
+        non_striker: Ramandeep Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 12.3:
+        actual_delivery: '12.3'
+        non_striker: RK Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: Ramandeep Singh
+    - 12.4:
+        actual_delivery: '12.4'
+        non_striker: RK Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Ramandeep Singh
+    - 12.5:
+        actual_delivery: '12.5'
+        non_striker: RK Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Ramandeep Singh
+    - 12.6:
+        actual_delivery: '12.6'
+        non_striker: Ramandeep Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 13.1:
+        actual_delivery: '13.1'
+        non_striker: Ramandeep Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 13.2:
+        actual_delivery: '13.2'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Ramandeep Singh
+    - 13.3:
+        actual_delivery: '13.3'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Ramandeep Singh
+        wicket:
+          player_out: Ramandeep Singh
+          kind: bowled
+    - 13.4:
+        actual_delivery: '13.4'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AS Roy
+    - 13.5:
+        actual_delivery: '13.5'
+        non_striker: RK Singh
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AS Roy
+    - 13.6:
+        actual_delivery: '13.6'
+        non_striker: AS Roy
+        bowler: Yash Raj Punja
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 14.1:
+        actual_delivery: '14.1'
+        non_striker: AS Roy
+        bowler: R Parag
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 14.2:
+        actual_delivery: '14.2'
+        non_striker: RK Singh
+        bowler: R Parag
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AS Roy
+    - 14.3:
+        actual_delivery: '14.3'
+        non_striker: RK Singh
+        bowler: R Parag
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AS Roy
+    - 14.4:
+        actual_delivery: '14.4'
+        non_striker: AS Roy
+        bowler: R Parag
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: RK Singh
+    - 14.5:
+        actual_delivery: '14.4'
+        non_striker: AS Roy
+        bowler: R Parag
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RK Singh
+    - 14.6:
+        actual_delivery: '14.5'
+        non_striker: AS Roy
+        bowler: R Parag
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 14.7:
+        actual_delivery: '14.6'
+        non_striker: RK Singh
+        bowler: R Parag
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: AS Roy
+    - 15.1:
+        actual_delivery: '15.1'
+        non_striker: AS Roy
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RK Singh
+    - 15.2:
+        actual_delivery: '15.2'
+        non_striker: AS Roy
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: RK Singh
+    - 15.3:
+        actual_delivery: '15.2'
+        non_striker: AS Roy
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          legbyes: 1
+        batsman: RK Singh
+    - 15.4:
+        actual_delivery: '15.3'
+        non_striker: RK Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: AS Roy
+    - 15.5:
+        actual_delivery: '15.4'
+        non_striker: RK Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: AS Roy
+    - 15.6:
+        actual_delivery: '15.4'
+        non_striker: RK Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AS Roy
+    - 15.7:
+        actual_delivery: '15.5'
+        non_striker: AS Roy
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 15.8:
+        actual_delivery: '15.6'
+        non_striker: RK Singh
+        bowler: Ravi Bishnoi
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: AS Roy
+    - 16.1:
+        actual_delivery: '16.1'
+        non_striker: AS Roy
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RK Singh
+    - 16.2:
+        actual_delivery: '16.2'
+        non_striker: AS Roy
+        bowler: JC Archer
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: RK Singh
+    - 16.3:
+        actual_delivery: '16.2'
+        non_striker: AS Roy
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RK Singh
+    - 16.4:
+        actual_delivery: '16.3'
+        non_striker: AS Roy
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 16.5:
+        actual_delivery: '16.4'
+        non_striker: RK Singh
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AS Roy
+    - 16.6:
+        actual_delivery: '16.5'
+        non_striker: AS Roy
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 16.7:
+        actual_delivery: '16.6'
+        non_striker: RK Singh
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AS Roy
+    - 17.1:
+        actual_delivery: '17.1'
+        non_striker: AS Roy
+        bowler: Brijesh Sharma
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RK Singh
+    - 17.2:
+        actual_delivery: '17.2'
+        non_striker: AS Roy
+        bowler: Brijesh Sharma
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RK Singh
+    - 17.3:
+        actual_delivery: '17.3'
+        non_striker: AS Roy
+        bowler: Brijesh Sharma
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: RK Singh
+    - 17.4:
+        actual_delivery: '17.3'
+        non_striker: AS Roy
+        bowler: Brijesh Sharma
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RK Singh
+    - 17.5:
+        actual_delivery: '17.4'
+        non_striker: AS Roy
+        bowler: Brijesh Sharma
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 17.6:
+        actual_delivery: '17.5'
+        non_striker: RK Singh
+        bowler: Brijesh Sharma
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: AS Roy
+    - 17.7:
+        actual_delivery: '17.6'
+        non_striker: RK Singh
+        bowler: Brijesh Sharma
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AS Roy
+    - 18.1:
+        actual_delivery: '18.1'
+        non_striker: RK Singh
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AS Roy
+    - 18.2:
+        actual_delivery: '18.2'
+        non_striker: AS Roy
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 18.3:
+        actual_delivery: '18.3'
+        non_striker: RK Singh
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: AS Roy
+    - 18.4:
+        actual_delivery: '18.4'
+        non_striker: RK Singh
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AS Roy
+    - 18.5:
+        actual_delivery: '18.5'
+        non_striker: AS Roy
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 18.6:
+        actual_delivery: '18.6'
+        non_striker: RK Singh
+        bowler: JC Archer
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: AS Roy
+    - 19.1:
+        actual_delivery: '19.1'
+        non_striker: AS Roy
+        bowler: Brijesh Sharma
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RK Singh
+    - 19.2:
+        actual_delivery: '19.2'
+        non_striker: AS Roy
+        bowler: Brijesh Sharma
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RK Singh
+    - 19.3:
+        actual_delivery: '19.3'
+        non_striker: AS Roy
+        bowler: Brijesh Sharma
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RK Singh
+    - 19.4:
+        actual_delivery: '19.4'
+        non_striker: AS Roy
+        bowler: Brijesh Sharma
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RK Singh
+    target:
+      overs: 20
+      runs: 156

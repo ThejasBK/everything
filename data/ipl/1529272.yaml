@@ -1,0 +1,2486 @@
+---
+meta:
+  data_version: 0.94
+  created: '2026-04-20'
+  revision: 2
+info:
+  balls_per_over: 6
+  city: New Chandigarh
+  competition: IPL
+  dates:
+  - '2026-04-19'
+  gender: male
+  match_type: T20
+  outcome:
+    winner: Punjab Kings
+    by:
+      runs: 54
+  overs: 20
+  player_of_match:
+  - Priyansh Arya
+  players:
+    Punjab Kings:
+    - Vijaykumar Vyshak
+    - Priyansh Arya
+    - P Simran Singh
+    - C Connolly
+    - SS Iyer
+    - MP Stoinis
+    - N Wadhera
+    - Shashank Singh
+    - M Jansen
+    - XC Bartlett
+    - Arshdeep Singh
+    - YS Chahal
+    Lucknow Super Giants:
+    - Mohsin Khan
+    - MR Marsh
+    - A Badoni
+    - RR Pant
+    - N Pooran
+    - AK Markram
+    - MD Choudhary
+    - Himmat Singh
+    - Mohammed Shami
+    - Avesh Khan
+    - Prince Yadav
+    - M Siddharth
+  registry:
+    people:
+      A Badoni: 872b03f7
+      AK Markram: 6a26221c
+      Arshdeep Singh: 244048f6
+      Avesh Khan: eef2536f
+      C Connolly: fe366f34
+      Himmat Singh: ebcfef83
+      J Madanagopal: 8275b04a
+      J Srinath: bad31fac
+      K Kelkar: 1d88908d
+      M Jansen: 81c36ee9
+      M Siddharth: cf0ccafa
+      MD Choudhary: 1c84109e
+      MP Stoinis: d9273ee7
+      MR Marsh: 3d8feaf8
+      Mohammed Shami: 8cf9814c
+      Mohsin Khan: c33d8116
+      N Pooran: 3241e3fd
+      N Wadhera: d1a60072
+      P Simran Singh: 9418198b
+      Prince Yadav: 80b2fb19
+      Priyansh Arya: b5797845
+      R Pandit: 8a604384
+      RR Pant: 919a3be2
+      SS Iyer: 85ec8e33
+      Shashank Singh: 26989d80
+      UV Gandhe: 43dd4011
+      Vijaykumar Vyshak: 54e52590
+      XC Bartlett: 3b53243a
+      YS Chahal: 57ee1fde
+    venues:
+      Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh: 98010cd2
+  teams:
+  - Punjab Kings
+  - Lucknow Super Giants
+  toss:
+    winner: Lucknow Super Giants
+    decision: field
+  umpires:
+  - J Madanagopal
+  - K Kelkar
+  venue: Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh
+  team_type: club
+innings:
+- 1st innings:
+    team: Punjab Kings
+    deliveries:
+    - 0.1:
+        actual_delivery: '0.1'
+        non_striker: P Simran Singh
+        bowler: Mohammed Shami
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: Priyansh Arya
+    - 0.2:
+        actual_delivery: '0.1'
+        non_striker: P Simran Singh
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Priyansh Arya
+    - 0.3:
+        actual_delivery: '0.2'
+        non_striker: P Simran Singh
+        bowler: Mohammed Shami
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: Priyansh Arya
+    - 0.4:
+        actual_delivery: '0.2'
+        non_striker: P Simran Singh
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 0.5:
+        actual_delivery: '0.3'
+        non_striker: Priyansh Arya
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: P Simran Singh
+        wicket:
+          player_out: P Simran Singh
+          fielders:
+          - MR Marsh
+          kind: caught
+    - 0.6:
+        actual_delivery: '0.4'
+        non_striker: Priyansh Arya
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 0.7:
+        actual_delivery: '0.5'
+        non_striker: Priyansh Arya
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 0.8:
+        actual_delivery: '0.6'
+        non_striker: Priyansh Arya
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Connolly
+    - 1.1:
+        actual_delivery: '1.1'
+        non_striker: C Connolly
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: Priyansh Arya
+    - 1.2:
+        actual_delivery: '1.2'
+        non_striker: C Connolly
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 1.3:
+        actual_delivery: '1.3'
+        non_striker: Priyansh Arya
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 1.4:
+        actual_delivery: '1.4'
+        non_striker: Priyansh Arya
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 1.5:
+        actual_delivery: '1.5'
+        non_striker: Priyansh Arya
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 1.6:
+        actual_delivery: '1.6'
+        non_striker: Priyansh Arya
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 2.1:
+        actual_delivery: '2.1'
+        non_striker: Priyansh Arya
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Connolly
+    - 2.2:
+        actual_delivery: '2.2'
+        non_striker: Priyansh Arya
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 2.3:
+        actual_delivery: '2.3'
+        non_striker: Priyansh Arya
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 2.4:
+        actual_delivery: '2.4'
+        non_striker: C Connolly
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: Priyansh Arya
+    - 2.5:
+        actual_delivery: '2.5'
+        non_striker: C Connolly
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 2.6:
+        actual_delivery: '2.6'
+        non_striker: Priyansh Arya
+        bowler: Mohammed Shami
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          legbyes: 1
+        batsman: C Connolly
+    - 3.1:
+        actual_delivery: '3.1'
+        non_striker: Priyansh Arya
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 3.2:
+        actual_delivery: '3.2'
+        non_striker: Priyansh Arya
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Connolly
+    - 3.3:
+        actual_delivery: '3.3'
+        non_striker: Priyansh Arya
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 3.4:
+        actual_delivery: '3.4'
+        non_striker: Priyansh Arya
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 3.5:
+        actual_delivery: '3.5'
+        non_striker: C Connolly
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: Priyansh Arya
+    - 3.6:
+        actual_delivery: '3.6'
+        non_striker: C Connolly
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: Priyansh Arya
+    - 4.1:
+        actual_delivery: '4.1'
+        non_striker: Priyansh Arya
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 4.2:
+        actual_delivery: '4.2'
+        non_striker: Priyansh Arya
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 4.3:
+        actual_delivery: '4.3'
+        non_striker: Priyansh Arya
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 4.4:
+        actual_delivery: '4.4'
+        non_striker: Priyansh Arya
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 4.5:
+        actual_delivery: '4.5'
+        non_striker: Priyansh Arya
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 4.6:
+        actual_delivery: '4.6'
+        non_striker: Priyansh Arya
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Connolly
+    - 5.1:
+        actual_delivery: '5.1'
+        non_striker: C Connolly
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 5.2:
+        actual_delivery: '5.2'
+        non_striker: Priyansh Arya
+        bowler: Mohsin Khan
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          legbyes: 1
+        batsman: C Connolly
+    - 5.3:
+        actual_delivery: '5.3'
+        non_striker: C Connolly
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: Priyansh Arya
+    - 5.4:
+        actual_delivery: '5.4'
+        non_striker: C Connolly
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: Priyansh Arya
+    - 5.5:
+        actual_delivery: '5.5'
+        non_striker: C Connolly
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: Priyansh Arya
+    - 5.6:
+        actual_delivery: '5.6'
+        non_striker: C Connolly
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: Priyansh Arya
+    - 6.1:
+        actual_delivery: '6.1'
+        non_striker: Priyansh Arya
+        bowler: A Badoni
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Connolly
+    - 6.2:
+        actual_delivery: '6.2'
+        non_striker: Priyansh Arya
+        bowler: A Badoni
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: C Connolly
+    - 6.3:
+        actual_delivery: '6.3'
+        non_striker: Priyansh Arya
+        bowler: A Badoni
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 6.4:
+        actual_delivery: '6.4'
+        non_striker: C Connolly
+        bowler: A Badoni
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 6.5:
+        actual_delivery: '6.5'
+        non_striker: Priyansh Arya
+        bowler: A Badoni
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 6.6:
+        actual_delivery: '6.6'
+        non_striker: C Connolly
+        bowler: A Badoni
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 7.1:
+        actual_delivery: '7.1'
+        non_striker: C Connolly
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 7.2:
+        actual_delivery: '7.2'
+        non_striker: Priyansh Arya
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 7.3:
+        actual_delivery: '7.3'
+        non_striker: Priyansh Arya
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: C Connolly
+    - 7.4:
+        actual_delivery: '7.4'
+        non_striker: Priyansh Arya
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 7.5:
+        actual_delivery: '7.5'
+        non_striker: C Connolly
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: Priyansh Arya
+    - 7.6:
+        actual_delivery: '7.6'
+        non_striker: C Connolly
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: Priyansh Arya
+    - 8.1:
+        actual_delivery: '8.1'
+        non_striker: Priyansh Arya
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 8.2:
+        actual_delivery: '8.2'
+        non_striker: C Connolly
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: Priyansh Arya
+    - 8.3:
+        actual_delivery: '8.3'
+        non_striker: C Connolly
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: Priyansh Arya
+    - 8.4:
+        actual_delivery: '8.4'
+        non_striker: C Connolly
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 8.5:
+        actual_delivery: '8.5'
+        non_striker: Priyansh Arya
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 8.6:
+        actual_delivery: '8.6'
+        non_striker: C Connolly
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 9.1:
+        actual_delivery: '9.1'
+        non_striker: C Connolly
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Priyansh Arya
+    - 9.2:
+        actual_delivery: '9.2'
+        non_striker: C Connolly
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Priyansh Arya
+    - 9.3:
+        actual_delivery: '9.3'
+        non_striker: C Connolly
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: Priyansh Arya
+    - 9.4:
+        actual_delivery: '9.4'
+        non_striker: C Connolly
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 9.5:
+        actual_delivery: '9.5'
+        non_striker: Priyansh Arya
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 9.6:
+        actual_delivery: '9.6'
+        non_striker: C Connolly
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 10.1:
+        actual_delivery: '10.1'
+        non_striker: C Connolly
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 10.2:
+        actual_delivery: '10.2'
+        non_striker: Priyansh Arya
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: C Connolly
+    - 10.3:
+        actual_delivery: '10.3'
+        non_striker: Priyansh Arya
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 10.4:
+        actual_delivery: '10.4'
+        non_striker: C Connolly
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 10.5:
+        actual_delivery: '10.5'
+        non_striker: Priyansh Arya
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: C Connolly
+    - 10.6:
+        actual_delivery: '10.6'
+        non_striker: Priyansh Arya
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Connolly
+    - 11.1:
+        actual_delivery: '11.1'
+        non_striker: C Connolly
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: Priyansh Arya
+    - 11.2:
+        actual_delivery: '11.2'
+        non_striker: C Connolly
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: Priyansh Arya
+    - 11.3:
+        actual_delivery: '11.3'
+        non_striker: C Connolly
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 11.4:
+        actual_delivery: '11.4'
+        non_striker: Priyansh Arya
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Connolly
+    - 11.5:
+        actual_delivery: '11.5'
+        non_striker: Priyansh Arya
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 11.6:
+        actual_delivery: '11.6'
+        non_striker: C Connolly
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Priyansh Arya
+    - 12.1:
+        actual_delivery: '12.1'
+        non_striker: Priyansh Arya
+        bowler: AK Markram
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: C Connolly
+    - 12.2:
+        actual_delivery: '12.2'
+        non_striker: Priyansh Arya
+        bowler: AK Markram
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: C Connolly
+    - 12.3:
+        actual_delivery: '12.3'
+        non_striker: Priyansh Arya
+        bowler: AK Markram
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: C Connolly
+    - 12.4:
+        actual_delivery: '12.4'
+        non_striker: Priyansh Arya
+        bowler: AK Markram
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: C Connolly
+    - 12.5:
+        actual_delivery: '12.4'
+        non_striker: Priyansh Arya
+        bowler: AK Markram
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 12.6:
+        actual_delivery: '12.5'
+        non_striker: C Connolly
+        bowler: AK Markram
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: Priyansh Arya
+    - 12.7:
+        actual_delivery: '12.6'
+        non_striker: C Connolly
+        bowler: AK Markram
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: Priyansh Arya
+    - 13.1:
+        actual_delivery: '13.1'
+        non_striker: Priyansh Arya
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+    - 13.2:
+        actual_delivery: '13.2'
+        non_striker: Priyansh Arya
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Connolly
+    - 13.3:
+        actual_delivery: '13.3'
+        non_striker: Priyansh Arya
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Connolly
+    - 13.4:
+        actual_delivery: '13.4'
+        non_striker: C Connolly
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Priyansh Arya
+    - 13.5:
+        actual_delivery: '13.5'
+        non_striker: Priyansh Arya
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Connolly
+        wicket:
+          player_out: C Connolly
+          fielders:
+          - M Siddharth
+          kind: caught
+    - 13.6:
+        actual_delivery: '13.6'
+        non_striker: Priyansh Arya
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SS Iyer
+    - 14.1:
+        actual_delivery: '14.1'
+        non_striker: Priyansh Arya
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SS Iyer
+    - 14.2:
+        actual_delivery: '14.2'
+        non_striker: SS Iyer
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Priyansh Arya
+        wicket:
+          player_out: Priyansh Arya
+          fielders:
+          - MR Marsh
+          kind: caught
+    - 14.3:
+        actual_delivery: '14.3'
+        non_striker: SS Iyer
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: MP Stoinis
+    - 14.4:
+        actual_delivery: '14.4'
+        non_striker: SS Iyer
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MP Stoinis
+    - 14.5:
+        actual_delivery: '14.5'
+        non_striker: MP Stoinis
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: SS Iyer
+    - 14.6:
+        actual_delivery: '14.6'
+        non_striker: MP Stoinis
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SS Iyer
+    - 15.1:
+        actual_delivery: '15.1'
+        non_striker: MP Stoinis
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: SS Iyer
+    - 15.2:
+        actual_delivery: '15.2'
+        non_striker: MP Stoinis
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: SS Iyer
+        wicket:
+          player_out: SS Iyer
+          fielders:
+          - Mohammed Shami
+          kind: caught
+    - 15.3:
+        actual_delivery: '15.3'
+        non_striker: MP Stoinis
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: N Wadhera
+    - 15.4:
+        actual_delivery: '15.4'
+        non_striker: N Wadhera
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MP Stoinis
+    - 15.5:
+        actual_delivery: '15.5'
+        non_striker: MP Stoinis
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: N Wadhera
+    - 15.6:
+        actual_delivery: '15.6'
+        non_striker: MP Stoinis
+        bowler: Mohsin Khan
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: N Wadhera
+    - 16.1:
+        actual_delivery: '16.1'
+        non_striker: MP Stoinis
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        replacements:
+          match:
+          - in: Himmat Singh
+            out: Mohsin Khan
+            team: Lucknow Super Giants
+            reason: impact_player
+        batsman: N Wadhera
+    - 16.2:
+        actual_delivery: '16.2'
+        non_striker: N Wadhera
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MP Stoinis
+    - 16.3:
+        actual_delivery: '16.3'
+        non_striker: MP Stoinis
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: N Wadhera
+    - 16.4:
+        actual_delivery: '16.4'
+        non_striker: MP Stoinis
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: N Wadhera
+    - 16.5:
+        actual_delivery: '16.5'
+        non_striker: MP Stoinis
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: N Wadhera
+        wicket:
+          player_out: N Wadhera
+          fielders:
+          - N Pooran
+          kind: caught
+    - 16.6:
+        actual_delivery: '16.6'
+        non_striker: MP Stoinis
+        bowler: M Siddharth
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: Shashank Singh
+    - 17.1:
+        actual_delivery: '17.1'
+        non_striker: Shashank Singh
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: MP Stoinis
+    - 17.2:
+        actual_delivery: '17.2'
+        non_striker: Shashank Singh
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: MP Stoinis
+    - 17.3:
+        actual_delivery: '17.3'
+        non_striker: Shashank Singh
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MP Stoinis
+    - 17.4:
+        actual_delivery: '17.4'
+        non_striker: Shashank Singh
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: MP Stoinis
+    - 17.5:
+        actual_delivery: '17.5'
+        non_striker: Shashank Singh
+        bowler: Avesh Khan
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          legbyes: 1
+        batsman: MP Stoinis
+    - 17.6:
+        actual_delivery: '17.6'
+        non_striker: MP Stoinis
+        bowler: Avesh Khan
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Shashank Singh
+    - 18.1:
+        actual_delivery: '18.1'
+        non_striker: Shashank Singh
+        bowler: Mohammed Shami
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: MP Stoinis
+    - 18.2:
+        actual_delivery: '18.1'
+        non_striker: Shashank Singh
+        bowler: Mohammed Shami
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: MP Stoinis
+    - 18.3:
+        actual_delivery: '18.1'
+        non_striker: Shashank Singh
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MP Stoinis
+    - 18.4:
+        actual_delivery: '18.2'
+        non_striker: Shashank Singh
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MP Stoinis
+    - 18.5:
+        actual_delivery: '18.3'
+        non_striker: Shashank Singh
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: MP Stoinis
+    - 18.6:
+        actual_delivery: '18.4'
+        non_striker: Shashank Singh
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MP Stoinis
+    - 18.7:
+        actual_delivery: '18.5'
+        non_striker: MP Stoinis
+        bowler: Mohammed Shami
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: Shashank Singh
+    - 18.8:
+        actual_delivery: '18.5'
+        non_striker: MP Stoinis
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: Shashank Singh
+    - 18.9:
+        actual_delivery: '18.6'
+        non_striker: MP Stoinis
+        bowler: Mohammed Shami
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: Shashank Singh
+    - 19.1:
+        actual_delivery: '19.1'
+        non_striker: Shashank Singh
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MP Stoinis
+    - 19.2:
+        actual_delivery: '19.2'
+        non_striker: MP Stoinis
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Shashank Singh
+    - 19.3:
+        actual_delivery: '19.3'
+        non_striker: Shashank Singh
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MP Stoinis
+    - 19.4:
+        actual_delivery: '19.4'
+        non_striker: MP Stoinis
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Shashank Singh
+        wicket:
+          player_out: Shashank Singh
+          fielders:
+          - AK Markram
+          kind: caught
+    - 19.5:
+        actual_delivery: '19.5'
+        non_striker: MP Stoinis
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: M Jansen
+    - 19.6:
+        actual_delivery: '19.6'
+        non_striker: M Jansen
+        bowler: Prince Yadav
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MP Stoinis
+        wicket:
+          player_out: MP Stoinis
+          fielders:
+          - N Pooran
+          kind: run out
+- 2nd innings:
+    team: Lucknow Super Giants
+    deliveries:
+    - 0.1:
+        actual_delivery: '0.1'
+        non_striker: A Badoni
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        replacements:
+          match:
+          - in: Vijaykumar Vyshak
+            out: N Wadhera
+            team: Punjab Kings
+            reason: impact_player
+        batsman: MR Marsh
+    - 0.2:
+        actual_delivery: '0.2'
+        non_striker: MR Marsh
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Badoni
+    - 0.3:
+        actual_delivery: '0.3'
+        non_striker: MR Marsh
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Badoni
+    - 0.4:
+        actual_delivery: '0.4'
+        non_striker: MR Marsh
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Badoni
+    - 0.5:
+        actual_delivery: '0.5'
+        non_striker: MR Marsh
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Badoni
+    - 0.6:
+        actual_delivery: '0.6'
+        non_striker: A Badoni
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MR Marsh
+    - 1.1:
+        actual_delivery: '1.1'
+        non_striker: MR Marsh
+        bowler: XC Bartlett
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: A Badoni
+    - 1.2:
+        actual_delivery: '1.1'
+        non_striker: MR Marsh
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Badoni
+    - 1.3:
+        actual_delivery: '1.2'
+        non_striker: A Badoni
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MR Marsh
+    - 1.4:
+        actual_delivery: '1.3'
+        non_striker: A Badoni
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: MR Marsh
+    - 1.5:
+        actual_delivery: '1.4'
+        non_striker: A Badoni
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: MR Marsh
+    - 1.6:
+        actual_delivery: '1.5'
+        non_striker: A Badoni
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MR Marsh
+    - 1.7:
+        actual_delivery: '1.6'
+        non_striker: A Badoni
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MR Marsh
+    - 2.1:
+        actual_delivery: '2.1'
+        non_striker: MR Marsh
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: A Badoni
+    - 2.2:
+        actual_delivery: '2.2'
+        non_striker: MR Marsh
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Badoni
+    - 2.3:
+        actual_delivery: '2.3'
+        non_striker: MR Marsh
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 3
+          batsman: 3
+        batsman: A Badoni
+    - 2.4:
+        actual_delivery: '2.4'
+        non_striker: A Badoni
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: MR Marsh
+    - 2.5:
+        actual_delivery: '2.5'
+        non_striker: A Badoni
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: MR Marsh
+    - 2.6:
+        actual_delivery: '2.6'
+        non_striker: A Badoni
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: MR Marsh
+    - 3.1:
+        actual_delivery: '3.1'
+        non_striker: MR Marsh
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Badoni
+    - 3.2:
+        actual_delivery: '3.2'
+        non_striker: MR Marsh
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: A Badoni
+    - 3.3:
+        actual_delivery: '3.3'
+        non_striker: MR Marsh
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: A Badoni
+    - 3.4:
+        actual_delivery: '3.4'
+        non_striker: MR Marsh
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Badoni
+    - 3.5:
+        actual_delivery: '3.5'
+        non_striker: A Badoni
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MR Marsh
+    - 3.6:
+        actual_delivery: '3.6'
+        non_striker: A Badoni
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: MR Marsh
+    - 4.1:
+        actual_delivery: '4.1'
+        non_striker: MR Marsh
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Badoni
+    - 4.2:
+        actual_delivery: '4.2'
+        non_striker: A Badoni
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MR Marsh
+    - 4.3:
+        actual_delivery: '4.3'
+        non_striker: A Badoni
+        bowler: M Jansen
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          legbyes: 1
+        batsman: MR Marsh
+    - 4.4:
+        actual_delivery: '4.4'
+        non_striker: MR Marsh
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: A Badoni
+    - 4.5:
+        actual_delivery: '4.5'
+        non_striker: MR Marsh
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: A Badoni
+    - 4.6:
+        actual_delivery: '4.6'
+        non_striker: MR Marsh
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Badoni
+    - 5.1:
+        actual_delivery: '5.1'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: A Badoni
+    - 5.2:
+        actual_delivery: '5.2'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Badoni
+    - 5.3:
+        actual_delivery: '5.3'
+        non_striker: A Badoni
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MR Marsh
+    - 5.4:
+        actual_delivery: '5.4'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Badoni
+    - 5.5:
+        actual_delivery: '5.5'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Badoni
+    - 5.6:
+        actual_delivery: '5.6'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Badoni
+        wicket:
+          player_out: A Badoni
+          fielders:
+          - XC Bartlett
+          kind: caught
+    - 6.1:
+        actual_delivery: '6.1'
+        non_striker: RR Pant
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MR Marsh
+    - 6.2:
+        actual_delivery: '6.2'
+        non_striker: MR Marsh
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RR Pant
+    - 6.3:
+        actual_delivery: '6.3'
+        non_striker: RR Pant
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MR Marsh
+    - 6.4:
+        actual_delivery: '6.4'
+        non_striker: MR Marsh
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RR Pant
+    - 6.5:
+        actual_delivery: '6.5'
+        non_striker: MR Marsh
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RR Pant
+    - 6.6:
+        actual_delivery: '6.6'
+        non_striker: MR Marsh
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RR Pant
+    - 7.1:
+        actual_delivery: '7.1'
+        non_striker: RR Pant
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MR Marsh
+    - 7.2:
+        actual_delivery: '7.2'
+        non_striker: MR Marsh
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: RR Pant
+    - 7.3:
+        actual_delivery: '7.3'
+        non_striker: MR Marsh
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: RR Pant
+    - 7.4:
+        actual_delivery: '7.4'
+        non_striker: MR Marsh
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RR Pant
+    - 7.5:
+        actual_delivery: '7.5'
+        non_striker: RR Pant
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: MR Marsh
+    - 7.6:
+        actual_delivery: '7.6'
+        non_striker: RR Pant
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MR Marsh
+    - 8.1:
+        actual_delivery: '8.1'
+        non_striker: RR Pant
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: MR Marsh
+    - 8.2:
+        actual_delivery: '8.1'
+        non_striker: RR Pant
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MR Marsh
+    - 8.3:
+        actual_delivery: '8.2'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RR Pant
+    - 8.4:
+        actual_delivery: '8.3'
+        non_striker: RR Pant
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MR Marsh
+    - 8.5:
+        actual_delivery: '8.4'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: RR Pant
+    - 8.6:
+        actual_delivery: '8.4'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RR Pant
+    - 8.7:
+        actual_delivery: '8.5'
+        non_striker: RR Pant
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MR Marsh
+    - 8.8:
+        actual_delivery: '8.6'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RR Pant
+    - 9.1:
+        actual_delivery: '9.1'
+        non_striker: MR Marsh
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RR Pant
+    - 9.2:
+        actual_delivery: '9.2'
+        non_striker: MR Marsh
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RR Pant
+    - 9.3:
+        actual_delivery: '9.3'
+        non_striker: RR Pant
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MR Marsh
+    - 9.4:
+        actual_delivery: '9.4'
+        non_striker: MR Marsh
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RR Pant
+    - 9.5:
+        actual_delivery: '9.5'
+        non_striker: RR Pant
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MR Marsh
+    - 9.6:
+        actual_delivery: '9.6'
+        non_striker: MR Marsh
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RR Pant
+    - 10.1:
+        actual_delivery: '10.1'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: RR Pant
+    - 10.2:
+        actual_delivery: '10.1'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RR Pant
+    - 10.3:
+        actual_delivery: '10.2'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RR Pant
+    - 10.4:
+        actual_delivery: '10.3'
+        non_striker: RR Pant
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MR Marsh
+    - 10.5:
+        actual_delivery: '10.4'
+        non_striker: RR Pant
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MR Marsh
+    - 10.6:
+        actual_delivery: '10.5'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RR Pant
+    - 10.7:
+        actual_delivery: '10.6'
+        non_striker: MR Marsh
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RR Pant
+    - 11.1:
+        actual_delivery: '11.1'
+        non_striker: RR Pant
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MR Marsh
+        wicket:
+          player_out: MR Marsh
+          fielders:
+          - XC Bartlett
+          kind: caught
+    - 11.2:
+        actual_delivery: '11.2'
+        non_striker: RR Pant
+        bowler: YS Chahal
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          legbyes: 1
+        batsman: N Pooran
+    - 11.3:
+        actual_delivery: '11.3'
+        non_striker: N Pooran
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RR Pant
+    - 11.4:
+        actual_delivery: '11.4'
+        non_striker: N Pooran
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RR Pant
+    - 11.5:
+        actual_delivery: '11.5'
+        non_striker: N Pooran
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RR Pant
+    - 11.6:
+        actual_delivery: '11.6'
+        non_striker: RR Pant
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: N Pooran
+    - 12.1:
+        actual_delivery: '12.1'
+        non_striker: N Pooran
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RR Pant
+    - 12.2:
+        actual_delivery: '12.2'
+        non_striker: RR Pant
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: N Pooran
+    - 12.3:
+        actual_delivery: '12.3'
+        non_striker: RR Pant
+        bowler: Arshdeep Singh
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: N Pooran
+    - 12.4:
+        actual_delivery: '12.3'
+        non_striker: RR Pant
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: N Pooran
+    - 12.5:
+        actual_delivery: '12.4'
+        non_striker: N Pooran
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RR Pant
+        wicket:
+          player_out: RR Pant
+          fielders:
+          - P Simran Singh
+          kind: caught
+    - 12.6:
+        actual_delivery: '12.5'
+        non_striker: N Pooran
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AK Markram
+    - 12.7:
+        actual_delivery: '12.6'
+        non_striker: AK Markram
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: N Pooran
+    - 13.1:
+        actual_delivery: '13.1'
+        non_striker: N Pooran
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AK Markram
+    - 13.2:
+        actual_delivery: '13.2'
+        non_striker: AK Markram
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: N Pooran
+    - 13.3:
+        actual_delivery: '13.3'
+        non_striker: AK Markram
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: N Pooran
+    - 13.4:
+        actual_delivery: '13.4'
+        non_striker: N Pooran
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AK Markram
+    - 13.5:
+        actual_delivery: '13.5'
+        non_striker: AK Markram
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: N Pooran
+    - 13.6:
+        actual_delivery: '13.6'
+        non_striker: N Pooran
+        bowler: YS Chahal
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AK Markram
+    - 14.1:
+        actual_delivery: '14.1'
+        non_striker: N Pooran
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AK Markram
+    - 14.2:
+        actual_delivery: '14.2'
+        non_striker: AK Markram
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: N Pooran
+        wicket:
+          player_out: N Pooran
+          fielders:
+          - SS Iyer
+          kind: caught
+    - 14.3:
+        actual_delivery: '14.3'
+        non_striker: AK Markram
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MD Choudhary
+    - 14.4:
+        actual_delivery: '14.4'
+        non_striker: AK Markram
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MD Choudhary
+    - 14.5:
+        actual_delivery: '14.5'
+        non_striker: MD Choudhary
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AK Markram
+    - 14.6:
+        actual_delivery: '14.6'
+        non_striker: AK Markram
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MD Choudhary
+    - 15.1:
+        actual_delivery: '15.1'
+        non_striker: AK Markram
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MD Choudhary
+    - 15.2:
+        actual_delivery: '15.2'
+        non_striker: MD Choudhary
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AK Markram
+    - 15.3:
+        actual_delivery: '15.3'
+        non_striker: AK Markram
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MD Choudhary
+    - 15.4:
+        actual_delivery: '15.4'
+        non_striker: MD Choudhary
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: AK Markram
+    - 15.5:
+        actual_delivery: '15.5'
+        non_striker: MD Choudhary
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: AK Markram
+    - 15.6:
+        actual_delivery: '15.6'
+        non_striker: MD Choudhary
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AK Markram
+    - 16.1:
+        actual_delivery: '16.1'
+        non_striker: MD Choudhary
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AK Markram
+    - 16.2:
+        actual_delivery: '16.2'
+        non_striker: AK Markram
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MD Choudhary
+    - 16.3:
+        actual_delivery: '16.3'
+        non_striker: AK Markram
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: MD Choudhary
+    - 16.4:
+        actual_delivery: '16.4'
+        non_striker: AK Markram
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MD Choudhary
+    - 16.5:
+        actual_delivery: '16.5'
+        non_striker: MD Choudhary
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AK Markram
+    - 16.6:
+        actual_delivery: '16.6'
+        non_striker: MD Choudhary
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          noballs: 1
+        batsman: AK Markram
+    - 16.7:
+        actual_delivery: '16.6'
+        non_striker: MD Choudhary
+        bowler: Vijaykumar Vyshak
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AK Markram
+    - 17.1:
+        actual_delivery: '17.1'
+        non_striker: AK Markram
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MD Choudhary
+    - 17.2:
+        actual_delivery: '17.2'
+        non_striker: AK Markram
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: MD Choudhary
+    - 17.3:
+        actual_delivery: '17.3'
+        non_striker: AK Markram
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MD Choudhary
+    - 17.4:
+        actual_delivery: '17.4'
+        non_striker: AK Markram
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MD Choudhary
+    - 17.5:
+        actual_delivery: '17.5'
+        non_striker: MD Choudhary
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: AK Markram
+    - 17.6:
+        actual_delivery: '17.6'
+        non_striker: MD Choudhary
+        bowler: Arshdeep Singh
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AK Markram
+    - 18.1:
+        actual_delivery: '18.1'
+        non_striker: MD Choudhary
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: AK Markram
+    - 18.2:
+        actual_delivery: '18.2'
+        non_striker: MD Choudhary
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: AK Markram
+    - 18.3:
+        actual_delivery: '18.3'
+        non_striker: MD Choudhary
+        bowler: XC Bartlett
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: AK Markram
+    - 18.4:
+        actual_delivery: '18.3'
+        non_striker: MD Choudhary
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AK Markram
+    - 18.5:
+        actual_delivery: '18.4'
+        non_striker: AK Markram
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: MD Choudhary
+    - 18.6:
+        actual_delivery: '18.5'
+        non_striker: AK Markram
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: MD Choudhary
+    - 18.7:
+        actual_delivery: '18.6'
+        non_striker: AK Markram
+        bowler: XC Bartlett
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MD Choudhary
+    - 19.1:
+        actual_delivery: '19.1'
+        non_striker: AK Markram
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MD Choudhary
+    - 19.2:
+        actual_delivery: '19.2'
+        non_striker: MD Choudhary
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AK Markram
+    - 19.3:
+        actual_delivery: '19.3'
+        non_striker: AK Markram
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: MD Choudhary
+    - 19.4:
+        actual_delivery: '19.4'
+        non_striker: MD Choudhary
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: AK Markram
+    - 19.5:
+        actual_delivery: '19.5'
+        non_striker: MD Choudhary
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AK Markram
+        wicket:
+          player_out: AK Markram
+          fielders:
+          - MP Stoinis
+          kind: caught
+    - 19.6:
+        actual_delivery: '19.6'
+        non_striker: MD Choudhary
+        bowler: M Jansen
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Himmat Singh
+    target:
+      overs: 20
+      runs: 255

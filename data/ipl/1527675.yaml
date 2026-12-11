@@ -1,0 +1,2409 @@
+---
+meta:
+  data_version: 0.94
+  created: '2026-03-30'
+  revision: 2
+info:
+  balls_per_over: 6
+  city: Mumbai
+  competition: IPL
+  dates:
+  - '2026-03-29'
+  gender: male
+  match_type: T20
+  outcome:
+    winner: Mumbai Indians
+    by:
+      wickets: 6
+  overs: 20
+  player_of_match:
+  - SN Thakur
+  players:
+    Kolkata Knight Riders:
+    - Kartik Tyagi
+    - AM Rahane
+    - FH Allen
+    - C Green
+    - A Raghuvanshi
+    - RK Singh
+    - Ramandeep Singh
+    - AS Roy
+    - SP Narine
+    - CV Varun
+    - VG Arora
+    - B Muzarabani
+    Mumbai Indians:
+    - JJ Bumrah
+    - RD Rickelton
+    - RG Sharma
+    - SA Yadav
+    - Tilak Varma
+    - HH Pandya
+    - Naman Dhir
+    - SE Rutherford
+    - SN Thakur
+    - M Markande
+    - AM Ghazanfar
+    - TA Boult
+  registry:
+    people:
+      A Raghuvanshi: d7017798
+      AM Ghazanfar: 9ca68676
+      AM Rahane: 29e95537
+      AS Roy: e4cdf230
+      Anish Sahasrabudhe: 2892df67
+      B Muzarabani: 449f4e3c
+      C Green: eaa76d3c
+      CV Varun: 5b7ab5a9
+      FH Allen: bf74b130
+      HH Pandya: dbe50b21
+      JJ Bumrah: 462411b3
+      Kartik Tyagi: 5d2eea49
+      M Markande: a9fd84fb
+      MK Pandey: 93b4fc78
+      MV Saidharshan Kumar: 54b6007b
+      Naman Dhir: fffa744b
+      Nitin Menon: e1d41d9e
+      RD Rickelton: e66732f8
+      RG Sharma: 740742ef
+      RK Singh: 0a509d6b
+      Ramandeep Singh: be24ead0
+      SA Yadav: 271f83cd
+      SE Rutherford: d014d5ac
+      SN Thakur: 1abb78f8
+      SP Narine: 9d430b40
+      Shakti Singh: eb90d319
+      TA Boult: a818c1be
+      Tilak Varma: b0482a1d
+      VG Arora: 7c3b3b78
+      Vinod Seshan: a3357a27
+    venues:
+      Wankhede Stadium, Mumbai: 9e236baa
+  teams:
+  - Kolkata Knight Riders
+  - Mumbai Indians
+  toss:
+    winner: Mumbai Indians
+    decision: field
+  umpires:
+  - Anish Sahasrabudhe
+  - MV Saidharshan Kumar
+  venue: Wankhede Stadium, Mumbai
+  team_type: club
+innings:
+- 1st innings:
+    team: Kolkata Knight Riders
+    deliveries:
+    - 0.1:
+        actual_delivery: '0.1'
+        non_striker: FH Allen
+        bowler: TA Boult
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: AM Rahane
+    - 0.2:
+        actual_delivery: '0.1'
+        non_striker: FH Allen
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AM Rahane
+    - 0.3:
+        actual_delivery: '0.2'
+        non_striker: FH Allen
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AM Rahane
+    - 0.4:
+        actual_delivery: '0.3'
+        non_striker: FH Allen
+        bowler: TA Boult
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: AM Rahane
+    - 0.5:
+        actual_delivery: '0.3'
+        non_striker: FH Allen
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: AM Rahane
+    - 0.6:
+        actual_delivery: '0.4'
+        non_striker: FH Allen
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AM Rahane
+    - 0.7:
+        actual_delivery: '0.5'
+        non_striker: FH Allen
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: AM Rahane
+    - 0.8:
+        actual_delivery: '0.6'
+        non_striker: FH Allen
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AM Rahane
+    - 1.1:
+        actual_delivery: '1.1'
+        non_striker: AM Rahane
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: FH Allen
+    - 1.2:
+        actual_delivery: '1.2'
+        non_striker: AM Rahane
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: FH Allen
+    - 1.3:
+        actual_delivery: '1.3'
+        non_striker: AM Rahane
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: FH Allen
+    - 1.4:
+        actual_delivery: '1.4'
+        non_striker: AM Rahane
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: FH Allen
+    - 1.5:
+        actual_delivery: '1.5'
+        non_striker: AM Rahane
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: FH Allen
+    - 1.6:
+        actual_delivery: '1.6'
+        non_striker: AM Rahane
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: FH Allen
+    - 2.1:
+        actual_delivery: '2.1'
+        non_striker: FH Allen
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 2.2:
+        actual_delivery: '2.2'
+        non_striker: AM Rahane
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: FH Allen
+    - 2.3:
+        actual_delivery: '2.3'
+        non_striker: AM Rahane
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: FH Allen
+    - 2.4:
+        actual_delivery: '2.4'
+        non_striker: AM Rahane
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: FH Allen
+    - 2.5:
+        actual_delivery: '2.5'
+        non_striker: AM Rahane
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: FH Allen
+    - 2.6:
+        actual_delivery: '2.6'
+        non_striker: AM Rahane
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: FH Allen
+    - 3.1:
+        actual_delivery: '3.1'
+        non_striker: FH Allen
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: AM Rahane
+    - 3.2:
+        actual_delivery: '3.2'
+        non_striker: FH Allen
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: AM Rahane
+    - 3.3:
+        actual_delivery: '3.3'
+        non_striker: FH Allen
+        bowler: HH Pandya
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          legbyes: 1
+        batsman: AM Rahane
+    - 3.4:
+        actual_delivery: '3.4'
+        non_striker: AM Rahane
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: FH Allen
+    - 3.5:
+        actual_delivery: '3.5'
+        non_striker: AM Rahane
+        bowler: HH Pandya
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: FH Allen
+    - 3.6:
+        actual_delivery: '3.5'
+        non_striker: AM Rahane
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: FH Allen
+    - 3.7:
+        actual_delivery: '3.6'
+        non_striker: AM Rahane
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: FH Allen
+    - 4.1:
+        actual_delivery: '4.1'
+        non_striker: FH Allen
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: AM Rahane
+    - 4.2:
+        actual_delivery: '4.2'
+        non_striker: FH Allen
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 4.3:
+        actual_delivery: '4.3'
+        non_striker: AM Rahane
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: FH Allen
+    - 4.4:
+        actual_delivery: '4.4'
+        non_striker: AM Rahane
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: FH Allen
+    - 4.5:
+        actual_delivery: '4.5'
+        non_striker: FH Allen
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AM Rahane
+    - 4.6:
+        actual_delivery: '4.6'
+        non_striker: FH Allen
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 5.1:
+        actual_delivery: '5.1'
+        non_striker: FH Allen
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 5.2:
+        actual_delivery: '5.2'
+        non_striker: AM Rahane
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: FH Allen
+        wicket:
+          player_out: FH Allen
+          fielders:
+          - Tilak Varma
+          kind: caught
+    - 5.3:
+        actual_delivery: '5.3'
+        non_striker: AM Rahane
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Green
+    - 5.4:
+        actual_delivery: '5.4'
+        non_striker: C Green
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: AM Rahane
+    - 5.5:
+        actual_delivery: '5.5'
+        non_striker: C Green
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AM Rahane
+    - 5.6:
+        actual_delivery: '5.6'
+        non_striker: C Green
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: AM Rahane
+    - 6.1:
+        actual_delivery: '6.1'
+        non_striker: AM Rahane
+        bowler: M Markande
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Green
+    - 6.2:
+        actual_delivery: '6.2'
+        non_striker: C Green
+        bowler: M Markande
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: AM Rahane
+    - 6.3:
+        actual_delivery: '6.3'
+        non_striker: C Green
+        bowler: M Markande
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AM Rahane
+    - 6.4:
+        actual_delivery: '6.4'
+        non_striker: C Green
+        bowler: M Markande
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: AM Rahane
+    - 6.5:
+        actual_delivery: '6.5'
+        non_striker: C Green
+        bowler: M Markande
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 6.6:
+        actual_delivery: '6.6'
+        non_striker: AM Rahane
+        bowler: M Markande
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: C Green
+    - 7.1:
+        actual_delivery: '7.1'
+        non_striker: C Green
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 7.2:
+        actual_delivery: '7.2'
+        non_striker: AM Rahane
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Green
+    - 7.3:
+        actual_delivery: '7.3'
+        non_striker: C Green
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 7.4:
+        actual_delivery: '7.4'
+        non_striker: AM Rahane
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Green
+    - 7.5:
+        actual_delivery: '7.5'
+        non_striker: C Green
+        bowler: AM Ghazanfar
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: AM Rahane
+    - 7.6:
+        actual_delivery: '7.5'
+        non_striker: C Green
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 7.7:
+        actual_delivery: '7.6'
+        non_striker: AM Rahane
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Green
+    - 8.1:
+        actual_delivery: '8.1'
+        non_striker: AM Rahane
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: C Green
+    - 8.2:
+        actual_delivery: '8.2'
+        non_striker: AM Rahane
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: C Green
+    - 8.3:
+        actual_delivery: '8.3'
+        non_striker: AM Rahane
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: C Green
+    - 8.4:
+        actual_delivery: '8.4'
+        non_striker: C Green
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 8.5:
+        actual_delivery: '8.5'
+        non_striker: AM Rahane
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: C Green
+        wicket:
+          player_out: C Green
+          fielders:
+          - SE Rutherford
+          kind: caught
+    - 8.6:
+        actual_delivery: '8.6'
+        non_striker: AM Rahane
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 9.1:
+        actual_delivery: '9.1'
+        non_striker: AM Rahane
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 9.2:
+        actual_delivery: '9.2'
+        non_striker: A Raghuvanshi
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: AM Rahane
+    - 9.3:
+        actual_delivery: '9.3'
+        non_striker: A Raghuvanshi
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 9.4:
+        actual_delivery: '9.4'
+        non_striker: AM Rahane
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: A Raghuvanshi
+    - 9.5:
+        actual_delivery: '9.5'
+        non_striker: AM Rahane
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 9.6:
+        actual_delivery: '9.6'
+        non_striker: A Raghuvanshi
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 10.1:
+        actual_delivery: '10.1'
+        non_striker: A Raghuvanshi
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: AM Rahane
+    - 10.2:
+        actual_delivery: '10.2'
+        non_striker: A Raghuvanshi
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: AM Rahane
+    - 10.3:
+        actual_delivery: '10.3'
+        non_striker: A Raghuvanshi
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: AM Rahane
+    - 10.4:
+        actual_delivery: '10.4'
+        non_striker: A Raghuvanshi
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AM Rahane
+    - 10.5:
+        actual_delivery: '10.5'
+        non_striker: A Raghuvanshi
+        bowler: AM Ghazanfar
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          legbyes: 1
+        batsman: AM Rahane
+    - 10.6:
+        actual_delivery: '10.6'
+        non_striker: AM Rahane
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 11.1:
+        actual_delivery: '11.1'
+        non_striker: A Raghuvanshi
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 11.2:
+        actual_delivery: '11.2'
+        non_striker: AM Rahane
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 11.3:
+        actual_delivery: '11.3'
+        non_striker: A Raghuvanshi
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 11.4:
+        actual_delivery: '11.4'
+        non_striker: AM Rahane
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 11.5:
+        actual_delivery: '11.5'
+        non_striker: AM Rahane
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 11.6:
+        actual_delivery: '11.6'
+        non_striker: A Raghuvanshi
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 12.1:
+        actual_delivery: '12.1'
+        non_striker: A Raghuvanshi
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AM Rahane
+    - 12.2:
+        actual_delivery: '12.2'
+        non_striker: A Raghuvanshi
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: AM Rahane
+    - 12.3:
+        actual_delivery: '12.3'
+        non_striker: AM Rahane
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 12.4:
+        actual_delivery: '12.4'
+        non_striker: AM Rahane
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: A Raghuvanshi
+    - 12.5:
+        actual_delivery: '12.5'
+        non_striker: AM Rahane
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: A Raghuvanshi
+    - 12.6:
+        actual_delivery: '12.6'
+        non_striker: AM Rahane
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 13.1:
+        actual_delivery: '13.1'
+        non_striker: AM Rahane
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 13.2:
+        actual_delivery: '13.2'
+        non_striker: AM Rahane
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 13.3:
+        actual_delivery: '13.3'
+        non_striker: A Raghuvanshi
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: AM Rahane
+        wicket:
+          player_out: AM Rahane
+          fielders:
+          - HH Pandya
+          kind: caught
+    - 13.4:
+        actual_delivery: '13.4'
+        non_striker: A Raghuvanshi
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 13.5:
+        actual_delivery: '13.5'
+        non_striker: RK Singh
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: A Raghuvanshi
+    - 13.6:
+        actual_delivery: '13.6'
+        non_striker: RK Singh
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 14.1:
+        actual_delivery: '14.1'
+        non_striker: A Raghuvanshi
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RK Singh
+    - 14.2:
+        actual_delivery: '14.2'
+        non_striker: A Raghuvanshi
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: RK Singh
+    - 14.3:
+        actual_delivery: '14.3'
+        non_striker: A Raghuvanshi
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 14.4:
+        actual_delivery: '14.4'
+        non_striker: RK Singh
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 14.5:
+        actual_delivery: '14.5'
+        non_striker: RK Singh
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: A Raghuvanshi
+    - 14.6:
+        actual_delivery: '14.6'
+        non_striker: RK Singh
+        bowler: AM Ghazanfar
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: A Raghuvanshi
+    - 15.1:
+        actual_delivery: '15.1'
+        non_striker: A Raghuvanshi
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RK Singh
+    - 15.2:
+        actual_delivery: '15.2'
+        non_striker: A Raghuvanshi
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RK Singh
+    - 15.3:
+        actual_delivery: '15.3'
+        non_striker: A Raghuvanshi
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 15.4:
+        actual_delivery: '15.4'
+        non_striker: RK Singh
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 15.5:
+        actual_delivery: '15.5'
+        non_striker: A Raghuvanshi
+        bowler: TA Boult
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: RK Singh
+    - 15.6:
+        actual_delivery: '15.5'
+        non_striker: A Raghuvanshi
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: RK Singh
+    - 15.7:
+        actual_delivery: '15.6'
+        non_striker: A Raghuvanshi
+        bowler: TA Boult
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 16.1:
+        actual_delivery: '16.1'
+        non_striker: A Raghuvanshi
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 16.2:
+        actual_delivery: '16.2'
+        non_striker: RK Singh
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: A Raghuvanshi
+    - 16.3:
+        actual_delivery: '16.3'
+        non_striker: RK Singh
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: A Raghuvanshi
+    - 16.4:
+        actual_delivery: '16.4'
+        non_striker: RK Singh
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 16.5:
+        actual_delivery: '16.5'
+        non_striker: A Raghuvanshi
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RK Singh
+    - 16.6:
+        actual_delivery: '16.6'
+        non_striker: A Raghuvanshi
+        bowler: SN Thakur
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RK Singh
+    - 17.1:
+        actual_delivery: '17.1'
+        non_striker: RK Singh
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: A Raghuvanshi
+    - 17.2:
+        actual_delivery: '17.2'
+        non_striker: RK Singh
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+    - 17.3:
+        actual_delivery: '17.3'
+        non_striker: RK Singh
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 17.4:
+        actual_delivery: '17.4'
+        non_striker: A Raghuvanshi
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 17.5:
+        actual_delivery: '17.5'
+        non_striker: RK Singh
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: A Raghuvanshi
+    - 17.6:
+        actual_delivery: '17.6'
+        non_striker: A Raghuvanshi
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 18.1:
+        actual_delivery: '18.1'
+        non_striker: A Raghuvanshi
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 18.2:
+        actual_delivery: '18.2'
+        non_striker: RK Singh
+        bowler: HH Pandya
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: A Raghuvanshi
+    - 18.3:
+        actual_delivery: '18.2'
+        non_striker: RK Singh
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: A Raghuvanshi
+    - 18.4:
+        actual_delivery: '18.3'
+        non_striker: RK Singh
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: A Raghuvanshi
+        wicket:
+          player_out: A Raghuvanshi
+          fielders:
+          - Tilak Varma
+          kind: caught
+    - 18.5:
+        actual_delivery: '18.4'
+        non_striker: RK Singh
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Ramandeep Singh
+    - 18.6:
+        actual_delivery: '18.5'
+        non_striker: Ramandeep Singh
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 18.7:
+        actual_delivery: '18.6'
+        non_striker: RK Singh
+        bowler: HH Pandya
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: Ramandeep Singh
+    - 19.1:
+        actual_delivery: '19.1'
+        non_striker: Ramandeep Singh
+        bowler: JJ Bumrah
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          noballs: 1
+        batsman: RK Singh
+    - 19.2:
+        actual_delivery: '19.1'
+        non_striker: Ramandeep Singh
+        bowler: JJ Bumrah
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: RK Singh
+    - 19.3:
+        actual_delivery: '19.1'
+        non_striker: Ramandeep Singh
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 19.4:
+        actual_delivery: '19.2'
+        non_striker: RK Singh
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Ramandeep Singh
+    - 19.5:
+        actual_delivery: '19.3'
+        non_striker: Ramandeep Singh
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RK Singh
+    - 19.6:
+        actual_delivery: '19.4'
+        non_striker: Ramandeep Singh
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: RK Singh
+    - 19.7:
+        actual_delivery: '19.5'
+        non_striker: Ramandeep Singh
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RK Singh
+    - 19.8:
+        actual_delivery: '19.6'
+        non_striker: RK Singh
+        bowler: JJ Bumrah
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Ramandeep Singh
+- 2nd innings:
+    team: Mumbai Indians
+    deliveries:
+    - 0.1:
+        actual_delivery: '0.1'
+        non_striker: RG Sharma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        replacements:
+          match:
+          - in: Kartik Tyagi
+            out: FH Allen
+            team: Kolkata Knight Riders
+            reason: impact_player
+        batsman: RD Rickelton
+    - 0.2:
+        actual_delivery: '0.2'
+        non_striker: RD Rickelton
+        bowler: VG Arora
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          legbyes: 1
+        batsman: RG Sharma
+    - 0.3:
+        actual_delivery: '0.3'
+        non_striker: RG Sharma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RD Rickelton
+    - 0.4:
+        actual_delivery: '0.4'
+        non_striker: RG Sharma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 0.5:
+        actual_delivery: '0.5'
+        non_striker: RG Sharma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 0.6:
+        actual_delivery: '0.6'
+        non_striker: RG Sharma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 1.1:
+        actual_delivery: '1.1'
+        non_striker: RD Rickelton
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RG Sharma
+    - 1.2:
+        actual_delivery: '1.2'
+        non_striker: RD Rickelton
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RG Sharma
+    - 1.3:
+        actual_delivery: '1.3'
+        non_striker: RD Rickelton
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RG Sharma
+    - 1.4:
+        actual_delivery: '1.4'
+        non_striker: RD Rickelton
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 1.5:
+        actual_delivery: '1.5'
+        non_striker: RG Sharma
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RD Rickelton
+    - 1.6:
+        actual_delivery: '1.6'
+        non_striker: RG Sharma
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 2.1:
+        actual_delivery: '2.1'
+        non_striker: RD Rickelton
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RG Sharma
+    - 2.2:
+        actual_delivery: '2.2'
+        non_striker: RD Rickelton
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RG Sharma
+    - 2.3:
+        actual_delivery: '2.3'
+        non_striker: RD Rickelton
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 2.4:
+        actual_delivery: '2.4'
+        non_striker: RG Sharma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 2.5:
+        actual_delivery: '2.5'
+        non_striker: RG Sharma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RD Rickelton
+    - 2.6:
+        actual_delivery: '2.6'
+        non_striker: RG Sharma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RD Rickelton
+    - 3.1:
+        actual_delivery: '3.1'
+        non_striker: RD Rickelton
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RG Sharma
+    - 3.2:
+        actual_delivery: '3.2'
+        non_striker: RD Rickelton
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 3.3:
+        actual_delivery: '3.3'
+        non_striker: RG Sharma
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RD Rickelton
+    - 3.4:
+        actual_delivery: '3.4'
+        non_striker: RD Rickelton
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 3.5:
+        actual_delivery: '3.5'
+        non_striker: RG Sharma
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RD Rickelton
+    - 3.6:
+        actual_delivery: '3.6'
+        non_striker: RG Sharma
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 4.1:
+        actual_delivery: '4.1'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RG Sharma
+    - 4.2:
+        actual_delivery: '4.2'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RG Sharma
+    - 4.3:
+        actual_delivery: '4.3'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RG Sharma
+    - 4.4:
+        actual_delivery: '4.4'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RG Sharma
+    - 4.5:
+        actual_delivery: '4.5'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RG Sharma
+    - 4.6:
+        actual_delivery: '4.6'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 5.1:
+        actual_delivery: '5.1'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RG Sharma
+    - 5.2:
+        actual_delivery: '5.2'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: RG Sharma
+    - 5.3:
+        actual_delivery: '5.3'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RG Sharma
+    - 5.4:
+        actual_delivery: '5.4'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RG Sharma
+    - 5.5:
+        actual_delivery: '5.5'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RG Sharma
+    - 5.6:
+        actual_delivery: '5.6'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: RG Sharma
+    - 6.1:
+        actual_delivery: '6.1'
+        non_striker: RG Sharma
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RD Rickelton
+    - 6.2:
+        actual_delivery: '6.2'
+        non_striker: RD Rickelton
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RG Sharma
+    - 6.3:
+        actual_delivery: '6.3'
+        non_striker: RD Rickelton
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 6.4:
+        actual_delivery: '6.4'
+        non_striker: RG Sharma
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RD Rickelton
+    - 6.5:
+        actual_delivery: '6.5'
+        non_striker: RG Sharma
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 6.6:
+        actual_delivery: '6.6'
+        non_striker: RG Sharma
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 7.1:
+        actual_delivery: '7.1'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 7.2:
+        actual_delivery: '7.2'
+        non_striker: RG Sharma
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RD Rickelton
+    - 7.3:
+        actual_delivery: '7.3'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RG Sharma
+    - 7.4:
+        actual_delivery: '7.4'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 7.5:
+        actual_delivery: '7.5'
+        non_striker: RG Sharma
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 7.6:
+        actual_delivery: '7.6'
+        non_striker: RG Sharma
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RD Rickelton
+    - 8.1:
+        actual_delivery: '8.1'
+        non_striker: RG Sharma
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RD Rickelton
+    - 8.2:
+        actual_delivery: '8.2'
+        non_striker: RG Sharma
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 8.3:
+        actual_delivery: '8.3'
+        non_striker: RG Sharma
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RD Rickelton
+    - 8.4:
+        actual_delivery: '8.4'
+        non_striker: RG Sharma
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RD Rickelton
+    - 8.5:
+        actual_delivery: '8.5'
+        non_striker: RD Rickelton
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 8.6:
+        actual_delivery: '8.6'
+        non_striker: RG Sharma
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 9.1:
+        actual_delivery: '9.1'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 1
+          total: 2
+          batsman: 1
+        extras:
+          noballs: 1
+        batsman: RG Sharma
+    - 9.2:
+        actual_delivery: '9.1'
+        non_striker: RG Sharma
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 9.3:
+        actual_delivery: '9.2'
+        non_striker: RG Sharma
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: RD Rickelton
+    - 9.4:
+        actual_delivery: '9.3'
+        non_striker: RG Sharma
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RD Rickelton
+    - 9.5:
+        actual_delivery: '9.4'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RG Sharma
+    - 9.6:
+        actual_delivery: '9.5'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 9.7:
+        actual_delivery: '9.6'
+        non_striker: RG Sharma
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 2
+          batsman: 2
+        batsman: RD Rickelton
+    - 10.1:
+        actual_delivery: '10.1'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 10.2:
+        actual_delivery: '10.2'
+        non_striker: RG Sharma
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RD Rickelton
+    - 10.3:
+        actual_delivery: '10.3'
+        non_striker: RG Sharma
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 10.4:
+        actual_delivery: '10.4'
+        non_striker: RG Sharma
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RD Rickelton
+    - 10.5:
+        actual_delivery: '10.5'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 10.6:
+        actual_delivery: '10.6'
+        non_striker: RG Sharma
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RD Rickelton
+    - 11.1:
+        actual_delivery: '11.1'
+        non_striker: RD Rickelton
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RG Sharma
+    - 11.2:
+        actual_delivery: '11.2'
+        non_striker: RD Rickelton
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RG Sharma
+    - 11.3:
+        actual_delivery: '11.3'
+        non_striker: RD Rickelton
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RG Sharma
+    - 11.4:
+        actual_delivery: '11.4'
+        non_striker: RG Sharma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RD Rickelton
+    - 11.5:
+        actual_delivery: '11.5'
+        non_striker: RD Rickelton
+        bowler: VG Arora
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: RG Sharma
+    - 11.6:
+        actual_delivery: '11.5'
+        non_striker: RD Rickelton
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RG Sharma
+        wicket:
+          player_out: RG Sharma
+          fielders:
+          - AS Roy
+          kind: caught
+    - 11.7:
+        actual_delivery: '11.6'
+        non_striker: RD Rickelton
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        replacements:
+          match:
+          - in: SA Yadav
+            out: JJ Bumrah
+            team: Mumbai Indians
+            reason: impact_player
+        batsman: SA Yadav
+    - 12.1:
+        actual_delivery: '12.1'
+        non_striker: SA Yadav
+        bowler: AS Roy
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 12.2:
+        actual_delivery: '12.2'
+        non_striker: SA Yadav
+        bowler: AS Roy
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RD Rickelton
+    - 12.3:
+        actual_delivery: '12.3'
+        non_striker: RD Rickelton
+        bowler: AS Roy
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SA Yadav
+    - 12.4:
+        actual_delivery: '12.4'
+        non_striker: SA Yadav
+        bowler: AS Roy
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RD Rickelton
+    - 12.5:
+        actual_delivery: '12.5'
+        non_striker: RD Rickelton
+        bowler: AS Roy
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: SA Yadav
+    - 12.6:
+        actual_delivery: '12.5'
+        non_striker: RD Rickelton
+        bowler: AS Roy
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SA Yadav
+    - 12.7:
+        actual_delivery: '12.6'
+        non_striker: SA Yadav
+        bowler: AS Roy
+        runs:
+          extras: 0
+          total: 6
+          batsman: 6
+        batsman: RD Rickelton
+    - 13.1:
+        actual_delivery: '13.1'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: SA Yadav
+    - 13.2:
+        actual_delivery: '13.2'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SA Yadav
+    - 13.3:
+        actual_delivery: '13.3'
+        non_striker: SA Yadav
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RD Rickelton
+    - 13.4:
+        actual_delivery: '13.4'
+        non_striker: RD Rickelton
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: SA Yadav
+    - 13.5:
+        actual_delivery: '13.5'
+        non_striker: SA Yadav
+        bowler: CV Varun
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          wides: 1
+        batsman: RD Rickelton
+    - 13.6:
+        actual_delivery: '13.5'
+        non_striker: SA Yadav
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 13.7:
+        actual_delivery: '13.6'
+        non_striker: SA Yadav
+        bowler: CV Varun
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: RD Rickelton
+    - 14.1:
+        actual_delivery: '14.1'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: SA Yadav
+    - 14.2:
+        actual_delivery: '14.2'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: SA Yadav
+        wicket:
+          player_out: SA Yadav
+          fielders:
+          - RK Singh
+          kind: caught
+    - 14.3:
+        actual_delivery: '14.3'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: Tilak Varma
+    - 14.4:
+        actual_delivery: '14.4'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Tilak Varma
+    - 14.5:
+        actual_delivery: '14.5'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Tilak Varma
+    - 14.6:
+        actual_delivery: '14.6'
+        non_striker: RD Rickelton
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Tilak Varma
+    - 15.1:
+        actual_delivery: '15.1'
+        non_striker: Tilak Varma
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: RD Rickelton
+    - 15.2:
+        actual_delivery: '15.2'
+        non_striker: Tilak Varma
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: RD Rickelton
+        wicket:
+          player_out: RD Rickelton
+          fielders:
+          - AS Roy
+          kind: run out
+    - 15.3:
+        actual_delivery: '15.3'
+        non_striker: HH Pandya
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Tilak Varma
+    - 15.4:
+        actual_delivery: '15.4'
+        non_striker: Tilak Varma
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: HH Pandya
+    - 15.5:
+        actual_delivery: '15.5'
+        non_striker: Tilak Varma
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: HH Pandya
+    - 15.6:
+        actual_delivery: '15.6'
+        non_striker: Tilak Varma
+        bowler: B Muzarabani
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: HH Pandya
+    - 16.1:
+        actual_delivery: '16.1'
+        non_striker: HH Pandya
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Tilak Varma
+    - 16.2:
+        actual_delivery: '16.2'
+        non_striker: Tilak Varma
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: HH Pandya
+    - 16.3:
+        actual_delivery: '16.3'
+        non_striker: HH Pandya
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Tilak Varma
+    - 16.4:
+        actual_delivery: '16.4'
+        non_striker: HH Pandya
+        bowler: Kartik Tyagi
+        runs:
+          extras: 1
+          total: 1
+          batsman: 0
+        extras:
+          legbyes: 1
+        batsman: Tilak Varma
+    - 16.5:
+        actual_delivery: '16.5'
+        non_striker: Tilak Varma
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: HH Pandya
+    - 16.6:
+        actual_delivery: '16.6'
+        non_striker: HH Pandya
+        bowler: Kartik Tyagi
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: Tilak Varma
+    - 17.1:
+        actual_delivery: '17.1'
+        non_striker: Tilak Varma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: HH Pandya
+    - 17.2:
+        actual_delivery: '17.2'
+        non_striker: Tilak Varma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: HH Pandya
+    - 17.3:
+        actual_delivery: '17.3'
+        non_striker: HH Pandya
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: Tilak Varma
+    - 17.4:
+        actual_delivery: '17.4'
+        non_striker: HH Pandya
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Tilak Varma
+    - 17.5:
+        actual_delivery: '17.5'
+        non_striker: Tilak Varma
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: HH Pandya
+    - 17.6:
+        actual_delivery: '17.6'
+        non_striker: HH Pandya
+        bowler: VG Arora
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: Tilak Varma
+    - 18.1:
+        actual_delivery: '18.1'
+        non_striker: Tilak Varma
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: HH Pandya
+    - 18.2:
+        actual_delivery: '18.2'
+        non_striker: HH Pandya
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Tilak Varma
+    - 18.3:
+        actual_delivery: '18.3'
+        non_striker: Tilak Varma
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: HH Pandya
+    - 18.4:
+        actual_delivery: '18.4'
+        non_striker: HH Pandya
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 0
+          batsman: 0
+        batsman: Tilak Varma
+        wicket:
+          player_out: Tilak Varma
+          fielders:
+          - MK Pandey (sub)
+          kind: caught
+    - 18.5:
+        actual_delivery: '18.5'
+        non_striker: HH Pandya
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 1
+          batsman: 1
+        batsman: Naman Dhir
+    - 18.6:
+        actual_delivery: '18.6'
+        non_striker: Naman Dhir
+        bowler: SP Narine
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: HH Pandya
+    - 19.1:
+        actual_delivery: '19.1'
+        non_striker: HH Pandya
+        bowler: AS Roy
+        runs:
+          extras: 0
+          total: 4
+          batsman: 4
+        batsman: Naman Dhir
+    target:
+      overs: 20
+      runs: 221
