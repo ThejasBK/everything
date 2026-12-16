@@ -1,6 +1,7 @@
 from pathlib import Path
 import re
 import sqlite3
+import random
 
 import pandas as pd
 import yaml
@@ -375,6 +376,25 @@ def build_ipl_player_database(
     bowling_city_comparison["city_average"] = bowling_city_comparison["city_runs_conceded"] / bowling_city_comparison["city_wickets"].replace(0, pd.NA)
     bowling_city_comparison["overall_average"] = bowling_city_comparison["overall_runs_conceded"] / bowling_city_comparison["overall_wickets"].replace(0, pd.NA)
 
+    output_directory = database_path.parent
+    bowler_profiles = build_bowler_profiles(deliveries, output_directory)
+
+    deliveries = deliveries.merge(
+        bowler_profiles,
+        on="bowler",
+        how="left",
+    )
+    player_matchups = player_matchups.merge(
+        bowler_profiles,
+        on="bowler",
+        how="left",
+    )
+    bowling_city_comparison = bowling_city_comparison.merge(
+        bowler_profiles,
+        on="bowler",
+        how="left",
+    )
+
     database_path.parent.mkdir(parents=True, exist_ok=True)
     with sqlite3.connect(database_path) as database:
         database.execute("DROP TABLE IF EXISTS batting_bowler_phase")
@@ -383,11 +403,474 @@ def build_ipl_player_database(
         player_matchups.to_sql("player_phase_matchup", database, if_exists="replace", index=False)
         batting_city_comparison.to_sql("batsman_city_comparison", database, if_exists="replace", index=False)
         bowling_city_comparison.to_sql("bowler_city_comparison", database, if_exists="replace", index=False)
+        bowler_profiles.to_sql("bowler_profiles", database, if_exists="replace", index=False)
 
     print(f"Created SQLite database: {database_path}")
     print("Tables: deliveries, player_phase_matchup, "
-          "batsman_city_comparison, bowler_city_comparison")
+          "batsman_city_comparison, bowler_city_comparison, bowler_profiles")
     return database_path
+
+
+def build_bowler_profiles(deliveries, output_directory):
+    """Create a bowler profile table and CSV.
+
+    Profiles are broadly classified as pace, seam/medium pace, off-spin,
+    leg-spin, or left-arm orthodox spin. Players not confidently classified
+    are marked unknown so the data is not presented as certain.
+    """
+    profiles = {
+        "A Kamboj": ("right", "fast", "right_arm_fast"),
+        "A Nortje": ("right", "fast", "right_arm_fast"),
+        "A Zampa": ("right", "leg-spin", "right_arm_leg_spin"),
+        "AD Russell": ("right", "pace", "right_arm_fast_medium"),
+        "AF Milne": ("right", "fast", "right_arm_fast"),
+        "AJ Hosein": ("left", "orthodox spin", "left_arm_orthodox"),
+        "AK Markram": ("right", "off-spin", "right_arm_off_spin"),
+        "AM Ghazanfar": ("right", "off-spin", "right_arm_off_spin"),
+        "AR Patel": ("left", "orthodox spin", "left_arm_orthodox"),
+        "Abdul Samad": ("right", "leg-spin", "right_arm_leg_spin"),
+        "Akash Deep": ("right", "fast-medium", "right_arm_fast_medium"),
+        "Akash Madhwal": ("right", "medium", "right_arm_fast_medium"),
+        "Akash Singh": ("left", "fast-medium", "left_arm_fast_medium"),
+        "Arjun Tendulkar": ("left", "fast-medium", "left_arm_fast_medium"),
+        "Arshdeep Singh": ("left", "fast-medium", "left_arm_fast_medium"),
+        "Ashok Sharma": ("right", "pace", "right_arm_fast_medium"),
+        "Ashwani Kumar": ("left", "medium-fast", "left_arm_fast_medium"),
+        "Auqib Nabi": ("right", "fast-medium", "right_arm_fast_medium"),
+        "Avesh Khan": ("right", "fast", "right_arm_fast"),
+        "Azmatullah Omarzai": ("right", "medium-fast", "right_arm_fast_medium"),
+        "B Kumar": ("right", "fast-medium", "right_arm_fast_medium"),
+        "B Muzarabani": ("right", "fast", "right_arm_fast"),
+        "BJ Dwarshuis": ("left", "fast-medium", "left_arm_fast_medium"),
+        "C Bosch": ("right", "fast-medium", "right_arm_fast_medium"),
+        "C Green": ("right", "fast-medium", "right_arm_fast_medium"),
+        "C Sakariya": ("left", "fast-medium", "left_arm_fast_medium"),
+        "CV Varun": ("right", "mystery spin", "right_arm_leg_spin"),
+        "D Ferreira": ("right", "off-spin", "right_arm_off_spin"),
+        "DA Payne": ("left", "fast-medium", "left_arm_fast_medium"),
+        "DJ Hooda": ("right", "off-spin", "right_arm_off_spin"),
+        "DL Chahar": ("right", "medium", "right_arm_fast_medium"),
+        "DS Rathi": ("left", "leg-spin", "left_arm_wrist_spin"),
+        "E Malinga": ("right", "fast", "right_arm_fast"),
+        "Fazalhaq Farooqi": ("left", "fast-medium", "left_arm_fast_medium"),
+        "G Coetzee": ("right", "fast", "right_arm_fast"),
+        "GF Linde": ("left", "orthodox spin", "left_arm_orthodox"),
+        "GJ Maxwell": ("right", "off-spin", "right_arm_off_spin"),
+        "HH Pandya": ("right", "medium-fast", "right_arm_fast_medium"),
+        "HV Patel": ("right", "medium-fast", "right_arm_fast_medium"),
+        "Harpreet Brar": ("left", "orthodox spin", "left_arm_orthodox"),
+        "Harsh Dubey": ("left", "orthodox spin", "left_arm_orthodox"),
+        "Harshit Rana": ("right", "fast", "right_arm_fast"),
+        "I Sharma": ("right", "fast-medium", "right_arm_fast_medium"),
+        "J Overton": ("right", "fast-medium", "right_arm_fast_medium"),
+        "JA Duffy": ("right", "fast", "right_arm_fast"),
+        "JC Archer": ("right", "fast", "right_arm_fast"),
+        "JD Unadkat": ("left", "fast-medium", "left_arm_fast_medium"),
+        "JJ Bumrah": ("right", "fast", "right_arm_fast"),
+        "JO Holder": ("right", "fast-medium", "right_arm_fast_medium"),
+        "JR Hazlewood": ("right", "fast-medium", "right_arm_fast_medium"),
+        "K Kartikeya": ("left", "orthodox spin", "left_arm_orthodox"),
+        "K Rabada": ("right", "fast", "right_arm_fast"),
+        "KA Jamieson": ("right", "fast-medium", "right_arm_fast_medium"),
+        "KH Pandya": ("left", "orthodox spin", "left_arm_orthodox"),
+        "KK Ahmed": ("left", "fast-medium", "left_arm_fast_medium"),
+        "KT Maphaka": ("left", "fast", "left_arm_fast"),
+        "KV Sharma": ("left", "leg-spin", "left_arm_wrist_spin"),
+        "Kuldeep Yadav": ("left", "wrist-spin", "left_arm_wrist_spin"),
+        "L Ngidi": ("right", "fast", "right_arm_fast"),
+        "LH Ferguson": ("right", "fast", "right_arm_fast"),
+        "LS Livingstone": ("right", "leg-spin", "right_arm_leg_spin"),
+        "M Jansen": ("left", "fast", "left_arm_fast"),
+        "M Markande": ("right", "leg-spin", "right_arm_leg_spin"),
+        "M Pathirana": ("right", "fast", "right_arm_fast"),
+        "M Siddharth": ("left", "orthodox spin", "left_arm_orthodox"),
+        "M Theekshana": ("right", "off-spin", "right_arm_off_spin"),
+        "M Prasidh Krishna": ("right", "fast-medium", "right_arm_fast_medium"),
+        "M Shahrukh Khan": ("right", "off-spin", "right_arm_off_spin"),
+        "MA Starc": ("left", "fast", "left_arm_fast"),
+        "MJ Henry": ("right", "fast-medium", "right_arm_fast_medium"),
+        "MJ Santner": ("left", "orthodox spin", "left_arm_orthodox"),
+        "MJ Suthar": ("left", "orthodox spin", "left_arm_orthodox"),
+        "MM Ali": ("right", "off-spin", "right_arm_off_spin"),
+        "MM Sharma": ("right", "medium", "right_arm_fast_medium"),
+        "MP Stoinis": ("right", "medium-fast", "right_arm_fast_medium"),
+        "MP Yadav": ("right", "medium", "right_arm_fast_medium"),
+        "MW Short": ("right", "off-spin", "right_arm_off_spin"),
+        "Mohammed Shami": ("right", "fast", "right_arm_fast"),
+        "Mohammed Siraj": ("right", "fast", "right_arm_fast"),
+        "Mohsin Khan": ("left", "fast-medium", "left_arm_fast_medium"),
+        "Mujeeb Ur Rahman": ("right", "off-spin", "right_arm_off_spin"),
+        "Mukesh Choudhary": ("left", "fast-medium", "left_arm_fast_medium"),
+        "Mukesh Kumar": ("right", "medium-fast", "right_arm_fast_medium"),
+        "Mustafizur Rahman": ("left", "fast-medium", "left_arm_fast_medium"),
+        "N Burger": ("left", "fast-medium", "left_arm_fast_medium"),
+        "N Thushara": ("right", "fast-medium", "right_arm_fast_medium"),
+        "NT Ellis": ("right", "fast-medium", "right_arm_fast_medium"),
+        "Navdeep Saini": ("right", "fast", "right_arm_fast"),
+        "Noor Ahmad": ("left", "wrist-spin", "left_arm_wrist_spin"),
+        "PVD Chameera": ("right", "fast", "right_arm_fast"),
+        "PJ Cummins": ("right", "fast", "right_arm_fast"),
+        "R Ashwin": ("right", "off-spin", "right_arm_off_spin"),
+        "R Sai Kishore": ("left", "orthodox spin", "left_arm_orthodox"),
+        "R Shepherd": ("right", "fast-medium", "right_arm_fast_medium"),
+        "RD Chahar": ("right", "leg-spin", "right_arm_leg_spin"),
+        "RJ Gleeson": ("right", "fast", "right_arm_fast"),
+        "RJW Topley": ("left", "fast-medium", "left_arm_fast_medium"),
+        "Ramandeep Singh": ("right", "medium", "right_arm_fast_medium"),
+        "Rashid Khan": ("right", "leg-spin", "right_arm_leg_spin"),
+        "Rasikh Salam": ("right", "fast-medium", "right_arm_fast_medium"),
+        "Ravi Bishnoi": ("right", "leg-spin", "right_arm_leg_spin"),
+        "S Dube": ("left", "medium", "left_arm_fast_medium"),
+        "SH Johnson": ("right", "fast", "right_arm_fast"),
+        "SM Curran": ("left", "fast-medium", "left_arm_fast_medium"),
+        "SN Thakur": ("right", "medium-fast", "right_arm_fast_medium"),
+        "Sakib Hussain": ("left", "fast-medium", "left_arm_fast_medium"),
+        "Sandeep Sharma": ("right", "medium", "right_arm_fast_medium"),
+        "Shahbaz Ahmed": ("left", "orthodox spin", "left_arm_orthodox"),
+        "Shivang Kumar": ("left", "orthodox spin", "left_arm_orthodox"),
+        "Simarjeet Singh": ("right", "fast-medium", "right_arm_fast_medium"),
+        "SP Narine": ("right", "off-spin", "right_arm_off_spin"),
+        "T Natarajan": ("left", "fast-medium", "left_arm_fast_medium"),
+        "TA Boult": ("left", "fast", "left_arm_fast"),
+        "TU Deshpande": ("right", "fast", "right_arm_fast"),
+        "Washington Sundar": ("right", "off-spin", "right_arm_off_spin"),
+        "XC Bartlett": ("right", "fast-medium", "right_arm_fast_medium"),
+        "YS Chahal": ("right", "leg-spin", "right_arm_leg_spin"),
+        "Yash Dayal": ("left", "fast-medium", "left_arm_fast_medium"),
+        "Yash Thakur": ("right", "fast-medium", "right_arm_fast_medium"),
+        "Yudhvir Singh": ("right", "medium-fast", "right_arm_fast_medium"),
+        "Zeeshan Ansari": ("right", "leg-spin", "right_arm_leg_spin"),
+    }
+
+    bowlers = sorted(deliveries["bowler"].dropna().astype(str).unique())
+    rows = []
+    for bowler in bowlers:
+        arm, style, bowling_type = profiles.get(
+            bowler, (None, None, None)
+        )
+        rows.append({
+            "bowler": bowler,
+            "bowling_arm": arm,
+            "bowling_style": style,
+            "bowling_type": bowling_type,
+            "profile_status": "curated" if bowler in profiles else "unknown",
+        })
+
+    profiles_frame = pd.DataFrame(rows)
+    output_directory.mkdir(parents=True, exist_ok=True)
+    csv_path = output_directory / "bowler_profiles.csv"
+    profiles_frame.to_csv(csv_path, index=False)
+    return profiles_frame
+
+
+def simulate_t20_match(
+    database_path=None,
+    team_a="Royal Challengers Bengaluru",
+    team_b="Chennai Super Kings",
+    toss_winner=None,
+    simulations=1000,
+    seed=42,
+):
+    """Run Monte Carlo T20 innings using aggregate SQLite player statistics.
+
+    Each innings has 11 available batters and five bowlers, with four overs
+    each. Outcome probabilities combine the batter's phase history, the
+    bowler's phase history, and the batter-bowler matchup when available.
+    """
+    random.seed(seed)
+    workspace_root = Path(__file__).resolve().parent.parent
+    database_path = (
+        Path(database_path)
+        if database_path is not None
+        else workspace_root / "data" / "processed" / "ipl_player_stats.sqlite"
+    )
+
+    with sqlite3.connect(database_path) as database:
+        deliveries = pd.read_sql_query("SELECT * FROM deliveries", database)
+        matchup_table = pd.read_sql_query("SELECT * FROM player_phase_matchup", database)
+
+    for column in (
+        "runs_scored_of_bat", "wides", "legbyes", "no ball",
+        "byes", "penalty", "wicket", "bowler_wicket", "batter_dismissal",
+    ):
+        deliveries[column] = pd.to_numeric(deliveries[column], errors="coerce").fillna(0)
+
+    def team_roster(team):
+        team_deliveries = deliveries[deliveries["Batting team"] == team]
+        counts = (
+            team_deliveries.groupby("Batsman")["balls_faced"]
+            .sum()
+            .sort_values(ascending=False)
+        )
+        return counts.head(11).index.tolist()
+
+    def team_bowlers(team):
+        team_deliveries = deliveries[deliveries["Bowling team"] == team]
+        counts = (
+            team_deliveries.groupby("bowler")["bowler_balls"]
+            .sum()
+            .sort_values(ascending=False)
+        )
+        return counts.head(5).index.tolist()
+
+    def phase_number(ball_number):
+        return ((ball_number - 1) // 20) + 1
+
+    def batter_phase_counts(batter, phase):
+        subset = deliveries[
+            (deliveries["Batsman"] == batter)
+            & (deliveries["phase_number"] == phase)
+        ]
+        if subset.empty:
+            subset = deliveries[deliveries["Batsman"] == batter]
+        return subset
+
+    def bowler_phase_counts(bowler, phase):
+        subset = deliveries[
+            (deliveries["bowler"] == bowler)
+            & (deliveries["phase_number"] == phase)
+        ]
+        if subset.empty:
+            subset = deliveries[deliveries["bowler"] == bowler]
+        return subset
+
+    def weighted_outcome(batter, bowler, phase):
+        batter_rows = batter_phase_counts(batter, phase)
+        bowler_rows = bowler_phase_counts(bowler, phase)
+
+        matchup_rows = matchup_table[
+            (matchup_table["Batsman"] == batter)
+            & (matchup_table["bowler"] == bowler)
+            & (matchup_table["phase_number"] == phase)
+        ]
+
+        outcome_weights = {}
+        categories = {
+            "dot": "is_dot",
+            "1": "is_single",
+            "2": "is_two",
+            "3": "is_three",
+            "4": "is_four",
+            "6": "is_six",
+            "wide": "is_wide",
+            "no_ball": "is_no_ball",
+            "legbye": "is_legbye",
+            "bye": "is_bye",
+        }
+
+        for outcome, column in categories.items():
+            batter_weight = float(batter_rows[column].sum()) if column in batter_rows else 0.0
+            bowler_weight = float(bowler_rows[column].sum()) if column in bowler_rows else 0.0
+
+            matchup_weight = 0.0
+            if not matchup_rows.empty:
+                batting_column = "dots" if outcome == "dot" else {
+                    "1": "singles", "2": "twos", "3": "threes",
+                    "4": "fours", "6": "sixes", "wide": "wides",
+                    "no_ball": "no_balls", "legbye": "legbyes",
+                    "bye": "byes",
+                }.get(outcome)
+                if batting_column and batting_column in matchup_rows:
+                    matchup_weight = float(matchup_rows[batting_column].sum())
+
+            outcome_weights[outcome] = (
+                0.45 * batter_weight
+                + 0.35 * bowler_weight
+                + 0.20 * matchup_weight
+            )
+
+        # Add wicket probability from batter dismissals and bowler wickets.
+        batter_legal_balls = max(float(batter_rows["balls_faced"].sum()), 1)
+        batter_wickets = float(batter_rows["batter_dismissal"].sum())
+        bowler_legal_balls = max(float(bowler_rows["bowler_balls"].sum()), 1)
+        bowler_wickets = float(bowler_rows["bowler_wicket"].sum())
+
+        matchup_wickets = 0.0
+        matchup_balls = 0.0
+        if not matchup_rows.empty:
+            matchup_wickets = float(matchup_rows["wickets"].sum())
+            matchup_balls = float(matchup_rows["balls_bowled"].sum())
+
+        wicket_probability = (
+            0.45 * (batter_wickets / batter_legal_balls)
+            + 0.35 * (bowler_wickets / bowler_legal_balls)
+            + 0.20 * (matchup_wickets / max(matchup_balls, 1))
+        )
+
+        other_mass = sum(outcome_weights.values())
+        if other_mass <= 0:
+            outcome_weights = {"dot": 700, "1": 140, "2": 55, "3": 5,
+                               "4": 65, "6": 25, "wide": 6,
+                               "no_ball": 2, "legbye": 1, "bye": 1}
+
+        # Wicket probability is applied as a proportion of the remaining ball mass.
+        scale = max(1.0 - wicket_probability, 0.02)
+        outcome_weights = {key: value * scale for key, value in outcome_weights.items()}
+        outcome_weights["wicket"] = max(wicket_probability, 0.01)
+
+        total = sum(outcome_weights.values())
+        outcome_weights = {key: value / total for key, value in outcome_weights.items()}
+        return outcome_weights
+
+    def choose(weights):
+        return random.choices(list(weights), weights=list(weights.values()), k=1)[0]
+
+    def simulate_innings(batting_team, bowling_team, target=None):
+        batters = team_roster(batting_team)
+        bowlers = team_bowlers(bowling_team)
+
+        if len(batters) < 2 or len(bowlers) == 0:
+            raise ValueError("Insufficient 2025–2026 delivery data for either team")
+
+        striker_index = 0
+        non_striker_index = 1
+        next_batter_index = 2
+        wickets = 0
+        score = 0
+        legal_balls = 0
+        timeline = []
+
+        bowler_overs = {bowler: 0 for bowler in bowlers}
+
+        for over in range(20):
+            eligible = [bowler for bowler in bowlers if bowler_overs[bowler] < 4]
+            if not eligible:
+                eligible = bowlers
+            bowler = eligible[over % len(eligible)]
+            bowler_overs[bowler] += 1
+
+            for ball_in_over in range(1, 7):
+                if wickets >= 10:
+                    break
+                if target is not None and score >= target:
+                    break
+
+                phase = ((legal_balls) // 20) + 1
+                striker = batters[striker_index]
+                bowler_name = bowler
+                outcomes = weighted_outcome(striker, bowler_name, phase)
+
+                # Redraw extras/outs until a legal-ball result is possible.
+                outcome = choose(outcomes)
+                while outcome in ("wide", "no_ball") and legal_balls >= 120:
+                    outcome = choose(outcomes)
+
+                if outcome == "wide":
+                    score += 1
+                    timeline.append({
+                        "ball": legal_balls + 1, "phase": phase,
+                        "batter": striker, "bowler": bowler_name,
+                        "outcome": outcome, "runs": 1, "wickets": wickets,
+                        "score": score,
+                    })
+                    continue
+
+                if outcome == "no_ball":
+                    score += 1
+                    timeline.append({
+                        "ball": legal_balls + 1, "phase": phase,
+                        "batter": striker, "bowler": bowler_name,
+                        "outcome": outcome, "runs": 1, "wickets": wickets,
+                        "score": score,
+                    })
+                    continue
+
+                legal_balls += 1
+
+                if outcome == "wicket":
+                    wickets += 1
+                    runs = 0
+                    if next_batter_index < len(batters):
+                        striker_index = next_batter_index
+                        next_batter_index += 1
+                elif outcome in ("dot", "legbye", "bye"):
+                    runs = 0
+                else:
+                    runs = int(outcome)
+                    score += runs
+
+                if outcome in ("1", "3"):
+                    striker_index, non_striker_index = non_striker_index, striker_index
+
+                timeline.append({
+                    "ball": legal_balls, "phase": phase,
+                    "batter": striker, "bowler": bowler_name,
+                    "outcome": outcome, "runs": runs, "wickets": wickets,
+                    "score": score,
+                })
+
+                if target is not None and score >= target:
+                    break
+
+            if legal_balls >= 120:
+                break
+
+            # Rotate ends after every completed over.
+            striker_index, non_striker_index = non_striker_index, striker_index
+
+        return {
+            "batting_team": batting_team,
+            "bowling_team": bowling_team,
+            "score": score,
+            "wickets": wickets,
+            "timeline": timeline,
+        }
+
+    toss_winner = toss_winner or team_a
+    if toss_winner == team_a:
+        batting_order = (team_a, team_b)
+    else:
+        batting_order = (team_b, team_a)
+
+    summary_rows = []
+    timeline_rows = []
+
+    for simulation_number in range(1, simulations + 1):
+        first = simulate_innings(batting_order[0], batting_order[1])
+        target = first["score"] + 1
+        second = simulate_innings(batting_order[1], batting_order[0], target=target)
+
+        if second["score"] >= target:
+            winner = batting_order[1]
+        else:
+            winner = batting_order[0]
+
+        summary_rows.append({
+            "simulation": simulation_number,
+            "winner": winner,
+            f"{batting_order[0]} score": first["score"],
+            f"{batting_order[0]} wickets": first["wickets"],
+            f"{batting_order[1]} score": second["score"],
+            f"{batting_order[1]} wickets": second["wickets"],
+        })
+
+        for inning_number, inning in enumerate((first, second), start=1):
+            for row in inning["timeline"]:
+                timeline_rows.append({
+                    "simulation": simulation_number,
+                    "innings": inning_number,
+                    "batting_team": inning["batting_team"],
+                    "bowling_team": inning["bowling_team"],
+                    **row,
+                })
+
+    summary = pd.DataFrame(summary_rows)
+    timeline = pd.DataFrame(timeline_rows)
+
+    output_directory = database_path.parent
+    output_directory.mkdir(parents=True, exist_ok=True)
+    summary.to_csv(output_directory / "t20_simulation_summary.csv", index=False)
+    timeline.to_csv(output_directory / "t20_simulation_timeline.csv", index=False)
+
+    win_counts = summary["winner"].value_counts()
+    print("T20 Monte Carlo result:")
+    for team in (team_a, team_b):
+        wins = int(win_counts.get(team, 0))
+        print(f"{team}: {wins}/{simulations} ({wins / simulations:.1%})")
+    print(f"Saved summary: {output_directory / 't20_simulation_summary.csv'}")
+    print(f"Saved timelines: {output_directory / 't20_simulation_timeline.csv'}")
+
+    return summary, timeline
 
 
 if __name__ == "__main__":
