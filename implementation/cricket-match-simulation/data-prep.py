@@ -1,0 +1,262 @@
+"""Prepare IPL delivery and player-statistics data for simulation."""
+
+from pathlib import Path
+import re
+import sqlite3
+
+import importlib.util
+import pandas as pd
+import yaml
+
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+DATA_DIRECTORY = PROJECT_ROOT / "data" / "ipl"
+OUTPUT_DIRECTORY = PROJECT_ROOT / "data" / "processed"
+DATABASE_PATH = OUTPUT_DIRECTORY / "ipl_player_stats.sqlite"
+
+
+def process_ipl_deliveries(years=(2025, 2026), output_name="ipl_deliveries"):
+    selected_years = {str(year) for year in years}
+    rows = []
+
+    for match_path in sorted(DATA_DIRECTORY.glob("*.yaml")):
+        with match_path.open("r", encoding="utf-8") as match_file:
+            match = yaml.safe_load(match_file)
+
+        info = match.get("info", {})
+        dates = info.get("dates", [])
+        date_of_game = str(dates[0]) if dates else None
+        if date_of_game is None or date_of_game[:4] not in selected_years:
+            continue
+
+        teams = info.get("teams", [])
+        city = info.get("city")
+
+        for innings_number, innings_entry in enumerate(match.get("innings", []), start=1):
+            innings_name = next(iter(innings_entry))
+            innings_data = innings_entry[innings_name]
+            batting_team = innings_data.get("team")
+            bowling_team = next((team for team in teams if team != batting_team), None)
+
+            for row_index, delivery_entry in enumerate(innings_data.get("deliveries", []), start=1):
+                delivery_number = next(iter(delivery_entry))
+                delivery = delivery_entry[delivery_number]
+                actual_delivery = str(delivery.get("actual_delivery", delivery_number))
+
+                ball_match = re.match(r"(\d+)\.(\d+)", actual_delivery)
+                if ball_match:
+                    over_number = int(ball_match.group(1))
+                    ball_in_over = int(ball_match.group(2))
+                    ball_number = (over_number * 6) + ball_in_over
+                else:
+                    ball_number = row_index
+
+                runs = delivery.get("runs", {})
+                wides = int(runs.get("wides", 0))
+                legbyes = int(runs.get("legbyes", 0))
+                no_ball = int(runs.get("noball", 0))
+                byes = int(runs.get("byes", 0))
+                penalty = int(runs.get("penalty", 0))
+
+                wickets = delivery.get("wickets", [])
+                if "wicket" in delivery:
+                    wicket_data = delivery["wicket"]
+                    wickets = wicket_data if isinstance(wicket_data, list) else [wicket_data]
+
+                wicket = 1 if wickets else 0
+                wicket_type = wickets[0].get("kind") if wickets else None
+
+                rows.append({
+                    "match_id": match_path.stem,
+                    "Batting team": batting_team,
+                    "Bowling team": bowling_team,
+                    "Batsman": delivery.get("batsman"),
+                    "non-striker": delivery.get("non_striker"),
+                    "bowler": delivery.get("bowler"),
+                    "ball number": ball_number,
+                    "runs_scored_of_bat": int(runs.get("batsman", 0)),
+                    "wides": wides,
+                    "legbyes": legbyes,
+                    "no ball": no_ball,
+                    "byes": byes,
+                    "penalty": penalty,
+                    "other_runs_scored": byes + penalty,
+                    "wicket": wicket,
+                    "type of wicket": wicket_type,
+                    "player_out": wickets[0].get("player_out") if wickets else None,
+                    "innings number": innings_number,
+                    "date of game": date_of_game,
+                    "city": city,
+                })
+
+    frame = pd.DataFrame(rows)
+    OUTPUT_DIRECTORY.mkdir(parents=True, exist_ok=True)
+    frame.to_csv(OUTPUT_DIRECTORY / f"{output_name}.csv", index=False)
+    frame.to_pickle(OUTPUT_DIRECTORY / f"{output_name}.pkl")
+    print(f"Processed {len(frame)} deliveries")
+    return frame
+
+
+def build_bowler_profiles(deliveries):
+    """Build bowler profile rows; unknown profiles are left for manual review."""
+    bowlers = sorted(deliveries["bowler"].dropna().astype(str).unique())
+    rows = [{
+        "bowler": bowler,
+        "bowling_arm": None,
+        "bowling_style": None,
+        "bowling_type": None,
+        "profile_status": "unknown",
+    } for bowler in bowlers]
+
+    frame = pd.DataFrame(rows)
+    frame.to_csv(OUTPUT_DIRECTORY / "bowler_profiles.csv", index=False)
+    return frame
+
+
+def build_ipl_player_database(csv_path=None, database_path=None):
+    csv_path = Path(csv_path) if csv_path else OUTPUT_DIRECTORY / "ipl_deliveries.csv"
+    database_path = Path(database_path) if database_path else DATABASE_PATH
+
+    deliveries = pd.read_csv(csv_path)
+    deliveries["ball number"] = pd.to_numeric(deliveries["ball number"], errors="coerce")
+    for column in ("runs_scored_of_bat", "wides", "legbyes", "no ball", "byes", "penalty", "wicket"):
+        deliveries[column] = pd.to_numeric(deliveries[column], errors="coerce").fillna(0)
+
+    deliveries = deliveries[
+        deliveries["ball number"].between(1, 120)
+        & deliveries["date of game"].astype(str).str.startswith(("2025-", "2026-"))
+    ].copy()
+
+    deliveries["phase_number"] = ((deliveries["ball number"] - 1) // 20) + 1
+    deliveries["phase"] = deliveries["phase_number"].map(lambda n: f"{(n - 1) * 20 + 1}-{n * 20}")
+    deliveries["balls_faced"] = (deliveries["wides"] == 0).astype(int)
+    deliveries["is_dot"] = ((deliveries["runs_scored_of_bat"] == 0) & (deliveries[["wides", "no ball", "legbyes", "byes", "penalty"]].eq(0).all(axis=1))).astype(int)
+    for runs, column in ((1, "is_single"), (2, "is_two"), (3, "is_three"), (4, "is_four"), (6, "is_six")):
+        deliveries[column] = (deliveries["runs_scored_of_bat"] == runs).astype(int)
+
+    wicket_type = deliveries["type of wicket"].fillna("").str.lower().str.strip()
+    deliveries["is_run_out"] = (
+        (deliveries["wicket"] == 1) & wicket_type.eq("run out")
+    ).astype(int)
+    deliveries["team_wicket"] = (deliveries["wicket"] == 1).astype(int)
+    deliveries["batter_dismissal"] = (
+        (deliveries["wicket"] == 1)
+        & (deliveries["player_out"].fillna("") == deliveries["Batsman"].fillna(""))
+    ).astype(int)
+    credited_wicket_types = {
+        "bowled", "caught", "caught and bowled", "lbw", "stumped", "hit wicket"
+    }
+    deliveries["bowler_wicket"] = (
+        (deliveries["wicket"] == 1)
+        & wicket_type.isin(credited_wicket_types)
+        & (deliveries["is_run_out"] == 0)
+    ).astype(int)
+    deliveries["bowler_balls"] = ((deliveries["wides"] == 0) & (deliveries["no ball"] == 0)).astype(int)
+    deliveries["bowler_runs_conceded"] = deliveries["runs_scored_of_bat"] + deliveries["wides"] + deliveries["no ball"]
+
+    extra_columns = ["wides", "no ball", "legbyes", "byes", "penalty"]
+    deliveries["extras_total"] = deliveries[extra_columns].sum(axis=1)
+    deliveries["is_wide"] = (deliveries["wides"] > 0).astype(int)
+    deliveries["is_no_ball"] = (deliveries["no ball"] > 0).astype(int)
+    deliveries["is_legbye"] = (deliveries["legbyes"] > 0).astype(int)
+    deliveries["is_bye"] = (deliveries["byes"] > 0).astype(int)
+    deliveries["is_other_extra"] = (deliveries["penalty"] > 0).astype(int)
+
+    player_matchups = deliveries.dropna(subset=["Batsman", "bowler"]).groupby(["Batsman", "bowler", "phase_number", "phase"], as_index=False).agg(
+        balls_faced=("balls_faced", "sum"), balls_bowled=("bowler_balls", "sum"),
+        batsman_runs=("runs_scored_of_bat", "sum"), runs_conceded=("bowler_runs_conceded", "sum"),
+        wickets=("bowler_wicket", "sum"), batter_dismissals=("batter_dismissal", "sum"),
+        team_wickets=("team_wicket", "sum"), run_outs=("is_run_out", "sum"),
+        dots=("is_dot", "sum"), singles=("is_single", "sum"), twos=("is_two", "sum"),
+        threes=("is_three", "sum"), fours=("is_four", "sum"), sixes=("is_six", "sum"),
+        wides=("is_wide", "sum"), no_balls=("is_no_ball", "sum"), legbyes=("is_legbye", "sum"),
+        byes=("is_bye", "sum"), other_extras=("is_other_extra", "sum"), extra_runs=("extras_total", "sum"),
+        wide_runs=("wides", "sum"), no_ball_runs=("no ball", "sum"), legbye_runs=("legbyes", "sum"),
+        bye_runs=("byes", "sum"), other_extra_runs=("penalty", "sum"),
+    )
+    player_matchups["strike_rate"] = player_matchups["batsman_runs"] / player_matchups["balls_faced"].replace(0, pd.NA) * 100
+    player_matchups["economy"] = player_matchups["runs_conceded"] / player_matchups["balls_bowled"].replace(0, pd.NA) * 6
+    player_matchups["bowling_average"] = player_matchups["runs_conceded"] / player_matchups["wickets"].replace(0, pd.NA)
+
+    city_batting = deliveries.dropna(subset=["city", "Batsman"]).groupby(["Batsman", "city"], as_index=False).agg(
+        city_balls=("balls_faced", "sum"), city_runs=("runs_scored_of_bat", "sum"),
+        city_dismissals=("batter_dismissal", "sum"), city_fours=("is_four", "sum"), city_sixes=("is_six", "sum"),
+    )
+    overall_batting = deliveries.dropna(subset=["Batsman"]).groupby("Batsman", as_index=False).agg(
+        overall_balls=("balls_faced", "sum"), overall_runs=("runs_scored_of_bat", "sum"),
+        overall_dismissals=("batter_dismissal", "sum"), overall_fours=("is_four", "sum"), overall_sixes=("is_six", "sum"),
+    )
+    batting_city = city_batting.merge(overall_batting, on="Batsman", how="left")
+    batting_city["city_strike_rate"] = batting_city["city_runs"] / batting_city["city_balls"].replace(0, pd.NA) * 100
+    batting_city["overall_strike_rate"] = batting_city["overall_runs"] / batting_city["overall_balls"].replace(0, pd.NA) * 100
+    batting_city["city_average"] = batting_city["city_runs"] / batting_city["city_dismissals"].replace(0, pd.NA)
+    batting_city["overall_average"] = batting_city["overall_runs"] / batting_city["overall_dismissals"].replace(0, pd.NA)
+
+    city_bowling = deliveries.dropna(subset=["city", "bowler"]).groupby(["bowler", "city"], as_index=False).agg(
+        city_balls=("bowler_balls", "sum"), city_runs_conceded=("bowler_runs_conceded", "sum"), city_wickets=("bowler_wicket", "sum"),
+    )
+    overall_bowling = deliveries.dropna(subset=["bowler"]).groupby("bowler", as_index=False).agg(
+        overall_balls=("bowler_balls", "sum"), overall_runs_conceded=("bowler_runs_conceded", "sum"), overall_wickets=("bowler_wicket", "sum"),
+    )
+    bowling_city = city_bowling.merge(overall_bowling, on="bowler", how="left")
+    bowling_city["city_economy"] = bowling_city["city_runs_conceded"] / bowling_city["city_balls"].replace(0, pd.NA) * 6
+    bowling_city["overall_economy"] = bowling_city["overall_runs_conceded"] / bowling_city["overall_balls"].replace(0, pd.NA) * 6
+    bowling_city["city_average"] = bowling_city["city_runs_conceded"] / bowling_city["city_wickets"].replace(0, pd.NA)
+    bowling_city["overall_average"] = bowling_city["overall_runs_conceded"] / bowling_city["overall_wickets"].replace(0, pd.NA)
+
+    legal_bowler_deliveries = deliveries[
+        deliveries["bowler"].notna()
+        & (deliveries["wides"] == 0)
+        & (deliveries["no ball"] == 0)
+    ].copy()
+    legal_bowler_deliveries["dot"] = (
+        legal_bowler_deliveries["runs_scored_of_bat"] == 0
+    ).astype(int)
+    for run_value, outcome_column in (
+        (1, "single"), (2, "two"), (3, "three"),
+        (4, "four"), (6, "six"),
+    ):
+        legal_bowler_deliveries[outcome_column] = (
+            legal_bowler_deliveries["runs_scored_of_bat"] == run_value
+        ).astype(int)
+
+    bowler_phase = legal_bowler_deliveries.groupby(
+        ["bowler", "phase_number", "phase"], as_index=False
+    ).agg(
+        legal_balls=("bowler_balls", "sum"),
+        runs_conceded=("bowler_runs_conceded", "sum"),
+        wickets=("bowler_wicket", "sum"),
+        dots=("dot", "sum"),
+        singles_conceded=("single", "sum"),
+        twos_conceded=("two", "sum"),
+        threes_conceded=("three", "sum"),
+        fours_conceded=("four", "sum"),
+        sixes_conceded=("six", "sum"),
+    )
+    bowler_phase["economy"] = (
+        6 * bowler_phase["runs_conceded"] / bowler_phase["legal_balls"]
+    )
+
+    profiles = build_bowler_profiles(deliveries)
+    deliveries = deliveries.merge(profiles, on="bowler", how="left")
+    player_matchups = player_matchups.merge(profiles, on="bowler", how="left")
+    bowling_city = bowling_city.merge(profiles, on="bowler", how="left")
+    bowler_phase = bowler_phase.merge(profiles, on="bowler", how="left")
+    bowler_phase.to_csv(OUTPUT_DIRECTORY / "bowler_phase_stats.csv", index=False)
+
+    database_path.parent.mkdir(parents=True, exist_ok=True)
+    with sqlite3.connect(database_path) as database:
+        deliveries.to_sql("deliveries", database, if_exists="replace", index=False)
+        player_matchups.to_sql("player_phase_matchup", database, if_exists="replace", index=False)
+        batting_city.to_sql("batsman_city_comparison", database, if_exists="replace", index=False)
+        bowling_city.to_sql("bowler_city_comparison", database, if_exists="replace", index=False)
+        profiles.to_sql("bowler_profiles", database, if_exists="replace", index=False)
+        bowler_phase.to_sql("bowler_phase_stats", database, if_exists="replace", index=False)
+
+    print(f"Created SQLite database: {database_path}")
+    return database_path
+
+
+if __name__ == "__main__":
+    process_ipl_deliveries()
+    build_ipl_player_database()
